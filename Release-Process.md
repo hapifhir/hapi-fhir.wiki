@@ -1,0 +1,1 @@
+This page outlines the process for creating a new release of HAPI FHIR
