@@ -1,4 +1,4 @@
 Welcome to the hapi-fhir wiki!
 
-* [Frequently Asked Questions (FAQ)](FAQ)
+* [Getting Help](Getting-Help)
 * [Release Process](Release-Process)
