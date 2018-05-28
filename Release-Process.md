@@ -80,7 +80,24 @@ git commit
 git push
 ```
 
-* Wait 24 hours for the new release to appear in Maven Central. Once it's there, you can publish the release in GitHub.
+* Wait ~24 hours for the new release to appear in Maven Central. Once it's there, you can publish the release in GitHub.
 
-* Announcement to mailing list.
+* Announcement to the Google Group.
 * Announcement to Zulip.
+
+* Update the Maven project version in the pom.xml files (the command below updates all pom.xml files in the project)
+
+```
+# Put the real version number instead of 3.5.0 below!
+mvn versions:set -DnewVersion=3.5.0-SNAPSHOT
+```
+
+* Commit and push
+
+```
+git add .
+git commit
+git push
+```
+
+Hurrah!
