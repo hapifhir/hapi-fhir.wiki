@@ -7,6 +7,7 @@ mvn pull
 ```
 
 * Create a release announcement and add it to [/src/site/xdoc/index.xml](https://github.com/jamesagnew/hapi-fhir/blob/master/src/site/xdoc/index.xml)
+   * Note: There is no hard rule about what to include in the list of changes, since technically it's just duplication for what's in the changelog. Any major feature enhancements, breaking changes, interesting outside contributions, etc. are all good candidates. I always do a scan of the changlog and pick out the highlights.
    * Note: Make sure any links in these notes are absolute links. These notes get copied a few places, and relative links cause subtle problems.
 * Update the Maven version
 
