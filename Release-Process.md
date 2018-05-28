@@ -36,6 +36,7 @@ nice -n 20 mvn -P ALLMODULES,DIST -Dgpg.passphrase=PASS -Dmaven.test.skip clean 
    * Wait a few minutes for the release to actually close. This takes up to 5 mins (you can do further steps below while you wait)
    * Click "refresh". If it shows as closed you are ready to move to the "release" step.
    * Click "release".
+   * You can test whether the release is live by visiting http://search.maven.org/ , but note that releases typically take up to 24 hours to propagate.
 
 * Create a new release by navigating to [New Release](https://github.com/jamesagnew/hapi-fhir/releases/new)
    * Give a tag similar to `v3.4.0`
