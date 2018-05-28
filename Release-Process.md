@@ -50,4 +50,11 @@ nice -n 20 mvn -P ALLMODULES,DIST -Dgpg.passphrase=PASS -Dmaven.test.skip clean 
 
 * Create a new release by navigating to [New Release](https://github.com/jamesagnew/hapi-fhir/releases/new)
    * Give a tag similar to `v3.4.0`
+   * Give a title similar to `HAPI FHIR 3.4.0`
    * Copy the release announcement from the index.html file, but make sure to remove any leading whitespace (the HTML will be treated as normal HTML if you trim the leading whitespace. Check the preview view to make sure you got it correctly.)
+   * Attach binaries by selecting them from `.../hapi-fhir/hapi-fhir-dist/target/`. To ensure they are uploaded in the correct order, do them two at a time as follows:
+      1. Standard Distribution archives
+      1. CLI archives
+      1. Android Distribution archives
+      1. JPA Server Example archives
+   * Publish the release (or save as draft as necessary).
