@@ -1,5 +1,11 @@
 This page outlines the process for creating a new release of HAPI FHIR.
 
+* Make sure you have the latest version checked out
+
+```
+mvn pull
+```
+
 * Create a release announcement and add it to [/src/site/xdoc/index.xml](https://github.com/jamesagnew/hapi-fhir/blob/master/src/site/xdoc/index.xml)
    * Note: Make sure any links in these notes are absolute links. These notes get copied a few places, and relative links cause subtle problems.
 * Update the Maven version
