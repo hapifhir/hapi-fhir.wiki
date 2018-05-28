@@ -42,7 +42,7 @@ nice -n 20 mvn -P ALLMODULES,DIST -Dgpg.passphrase=PASS -Dmaven.test.skip clean 
    * Navigate to: https://oss.sonatype.org/#welcome
    * Log in
    * Click "Staging Repositories" on the left hand side
-   * Select the HAPI release and click "close"
+   * Select the HAPI release and click "close" (e.g. `cauhn-####`)
    * Wait a few minutes for the release to actually close. This takes up to 5 mins (you can do further steps below while you wait)
    * Click "refresh". If it shows as closed you are ready to move to the "release" step.
    * Click "release".
@@ -57,4 +57,30 @@ nice -n 20 mvn -P ALLMODULES,DIST -Dgpg.passphrase=PASS -Dmaven.test.skip clean 
       1. CLI archives
       1. Android Distribution archives
       1. JPA Server Example archives
-   * Publish the release (or save as draft as necessary).
+   * Save the release as a draft.
+
+* Deploy the site.
+
+```bash
+mvn -P SITE site-deploy
+```
+
+This will fail with the following output:
+
+```bash
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-scm-publish-plugin:1.1:publish-scm (scm-publish) on project hapi-fhir: Failed to delete removed files to SCM: Exception while executing SCM command. Error while executing command. Error while executing process. Cannot run program "/bin/sh" (in directory "/home/user/sites/scm/hapi-fhir"): error=7, Argument list too long -> [Help 1]
+```
+
+* Navigate to `.../sites/scm/hapi-fhir`.
+* Commit and push
+
+```
+git add .
+git commit
+git push
+```
+
+* Wait 24 hours for the new release to appear in Maven Central. Once it's there, you can publish the release in GitHub.
+
+* Announcement to mailing list.
+* Announcement to Zulip.
