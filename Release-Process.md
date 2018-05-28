@@ -21,6 +21,7 @@ mvn versions:set -DnewVersion=3.4.0
 nice -n 20 mvn -P ALLMODULES,DIST -Dgpg.passphrase=PASS clean install
 ```
 
+* Update the date in [src/changes/changes.xml](https://github.com/jamesagnew/hapi-fhir/blob/master/src/changes/changes.xml) under the new release number to be today's date in the format `YYYY-MM-DD`
 * Commit and push
 
 ```
