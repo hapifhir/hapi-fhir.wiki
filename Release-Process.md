@@ -1,1 +1,42 @@
-This page outlines the process for creating a new release of HAPI FHIR
+This page outlines the process for creating a new release of HAPI FHIR.
+
+* Create a release announcement and add it to [/src/site/xdoc/index.xml](https://github.com/jamesagnew/hapi-fhir/blob/master/src/site/xdoc/index.xml)
+   * Note: Make sure any links in these notes are absolute links. These notes get copied a few places, and relative links cause subtle problems.
+* Update the Maven version
+
+```
+mvn versions:set -DnewVersion=3.4.0
+```
+
+* Build the release once more to make sure it builds
+
+```
+nice -n 20 mvn -P ALLMODULES,DIST -Dgpg.passphrase=PASS clean install
+```
+
+* Commit and push
+
+```
+git add .
+git commit
+git push
+```
+
+* Push a build to the Maven repos
+
+```
+nice -n 20 mvn -P ALLMODULES,DIST -Dgpg.passphrase=PASS -Dmaven.test.skip clean deploy
+```
+
+* Deploy the release to the OSS repo
+   * Navigate to: https://oss.sonatype.org/#welcome
+   * Log in
+   * Click "Staging Repositories" on the left hand side
+   * Select the HAPI release and click "close"
+   * Wait a few minutes for the release to actually close. This takes up to 5 mins (you can do further steps below while you wait)
+   * Click "refresh". If it shows as closed you are ready to move to the "release" step.
+   * Click "release".
+
+* Create a new release by navigating to [New Release](https://github.com/jamesagnew/hapi-fhir/releases/new)
+   * Give a tag similar to `v3.4.0`
+   * Copy the release announcement from the index.html file, but make sure to remove any leading whitespace (the HTML will be treated as normal HTML if you trim the leading whitespace. Check the preview view to make sure you got it correctly.)
