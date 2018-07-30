@@ -87,6 +87,15 @@ git push
 
 * Update the Maven project version in the pom.xml files (the command below updates all pom.xml files in the project)
 
+# Update the Reference Projects
+
+Update the HAPI FHIR version in the following projects:
+
+* https://github.com/hapifhir/hapi-fhir-android-integration-test
+* https://github.com/hapifhir/hapi-fhir-jpaserver-starter
+
+# Bump Git to the Next Version
+
 ```
 # Put the real version number instead of 3.5.0 below!
 mvn versions:set -DnewVersion=3.5.0-SNAPSHOT
