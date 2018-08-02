@@ -13,7 +13,7 @@ Please do not email us at our personal email addressees with questions about how
 When asking questions on the HAPI FHIR Google Group (or on Zulip), please include the following details:
 
 * What is the real-word business problem you are trying to solve (e.g. what kind of software are you trying to build, who will be using it, etc.) It may not seem important to others, but it is always useful for people to understand the context in which you are using HAPI FHIR.
-* What version of HAPI FHIR are you using, and is it the latest version available? Other details about your platform may be helpful too (OS, Web Server, etc.)
+* What version of HAPI FHIR are you using, and is it the latest version available? Other details about your platform may be helpful too (OS, Web Server, etc.). If you have not tried using the latest version of HAPI FHIR, please try that first.
 * What steps have you tried already? You are more likely to receive help if you demonstrate that you have made an effort to solve your problem on your own.
 
 Please consider the following points of etiquette:
