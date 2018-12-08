@@ -1,5 +1,5 @@
 # Background
-In the fall of 2018, we have been modifying HAPI-FHIR Server Subscription functionality to add support for running subscription matching outside of the REST server in a separate process.  This has happened in stages:
+In the fall of 2018, we have been modifying HAPI-FHIR Server Subscription functionality to add support for running subscription processing outside of the REST server in a separate server.  This has happened in stages:
 
 [In-memory matcher](https://github.com/jamesagnew/hapi-fhir/pull/1116) added a new class SubscriptionMatcherInMemory that matches incoming resources against subscription criteria by examining the content within the resource directly as opposed to querying the database.
 
@@ -44,3 +44,33 @@ When a resource arrives, it is sent to each type of interceptor.  Each intercept
 1. Loop through all the subscriptions in that Interceptor's cache and check if the resource matches it.
 1. If the resource matches, it sends it to the Delivery Queue belonging to that subscription.
 1. The DeliveryHandler then pulls it from the Delivery Queue and sends it out as e-mail, a rest call, etc.
+
+# Proposed Redesign
+In a configuration where subscription matching happens in a separate server from the REST server, it will work as follows.  The process below assumes that all resources successfully processed by the FHIR-Server will also be sent to the Subscription Server.  The process of how resources are passed onto the Subscription Server is not described here. 
+
+## FHIR-Server and Subscription Server Configuration
+1. Both the FHIR Server and the Subscription Server will have a new configuration attribute which contains the list of Subscription types supported by the cluster of FHIR servers.
+
+## FHIR-Server Startup
+1. A new SubscriptionActivatingInterceptor at startup will activate any supported subscriptions in the database that need to be activated.
+
+## Subscription Server Startup
+1. A new SubscriptionRegistry will maintain 3 caches for all supported subscriptions.  When it starts up, it loads the caches with all supported subscriptions.  (I.e. there are no longer separate caches for each type).
+
+## Subscription arrives on FHIR-Server
+1. SubscriptionActivatingInterceptor validates the criteria, and reject the CREATE/UPDATE if it's invalid.
+1. If the subscription is REQUESTED, change it to ACTIVE and send it back to itself to be processed a second time.
+
+## Subscription arrives at Subscription Server
+1. If the subscription not ACTIVE, ignore it.
+1. Otherwise, the SubscriptionRegistry creates a Delivery Queue and a DeliveryHandler based on the type of Subscription (e.g. an email DeliveryHandler for eMail subscriptions) and populate the three subscription hashes in the registry.
+
+## Resource arrives at Subscription Server
+1. Loop through all the subscriptions in the SubscriptionRegistry cache and check if the resource matches it.
+1. If the resource matches, it sends it to the Delivery Queue belonging to that subscription.
+1. The DeliveryHandler then pulls it from the Delivery Queue and sends it out as e-mail, a rest call, etc.
+
+# Backwards compatibility
+In the case where the FHIR Server and the Subscription server are on the same server, it will still work in this new way.  The main differences are that:
+1. The new config parameter is used to determine which types of subscriptions are supported (rather than the presence of an interceptor of that type)
+1. All subscriptions will be looped over in one thread rather than the looping happening in different threads for different subscription types.
