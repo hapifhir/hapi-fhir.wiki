@@ -1,7 +1,6 @@
 There are two ways to perform Subscription Matching using the HAPI-FHIR JPA Server:
 
-1. Within a FHIR Server Endpoint using the SubscriptionMatchingInterceptor:
-Within the FHIR Server:
+1. Within a FHIR Server Endpoint using the SubscriptionMatchingInterceptor.  Within the FHIR Server:
 ```
 myDaoConfig.addSupportedSubscriptionType(Subscription.SubscriptionChannelType.RESTHOOK);
 myDaoConfig.setSubscriptionMatchingEnabled(true);
