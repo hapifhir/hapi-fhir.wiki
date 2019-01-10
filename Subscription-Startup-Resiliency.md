@@ -16,8 +16,8 @@ myDaoConfig.setSubscriptionMatchingEnabled(false);
 mySubscriptionInterceptorLoader.registerInterceptors();
 ```
 
-Also, create your own interceptor within the FHIR Server that sends all Resources to a SubscribableChannel.  Then subscribe the StandaloneSubscriptionMessageHandler to that SubcribableChannel:
+In this scenario, you will need to register your own FHIR Server interceptor that sends all Resources to a SubscribableChannel.  Then subscribe the StandaloneSubscriptionMessageHandler to that SubcribableChannel within your Message Consumer Server:
 ```
-// Message Consumer Config:
+// Message Consumer Server Config:
 mySubscribableChannel.subscribe(myStandaloneSubscriptionMessageHandler);
 ```
