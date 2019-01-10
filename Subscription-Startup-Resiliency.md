@@ -42,5 +42,5 @@ In both topologies, all ActiveSubscriptionRegistries are updated as new Subscrip
 
 # SearchParamRegistry
 
-The SearchParamRegistry works differently.  It is not initialized at startup.  Rather, it synchronizes its contents on a schedule of once every ten seconds (either via a database call or an HTTP call).
+The SearchParamRegistry works differently.  It is not initialized at startup.  Rather, it synchronizes its contents on a schedule of once per hour (either via a database call or an HTTP call).
 
