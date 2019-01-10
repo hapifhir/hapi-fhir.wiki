@@ -8,7 +8,7 @@ myDaoConfig.setSubscriptionMatchingEnabled(true);
 mySubscriptionInterceptorLoader.registerInterceptors();
 ```
 
-2. Outside of the FHIR Server Endpoint using a StandaloneSubscriptionMessageHandler.
+2. Outside of the FHIR Server Endpoint using a StandaloneSubscriptionMessageHandler:
 ```
 // FHIR Server Config
 myDaoConfig.addSupportedSubscriptionType(Subscription.SubscriptionChannelType.RESTHOOK);
