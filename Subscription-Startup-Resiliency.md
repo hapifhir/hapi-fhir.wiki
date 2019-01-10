@@ -21,3 +21,10 @@ In this scenario, you will need to register your own FHIR Server interceptor tha
 // Message Consumer Server Config:
 mySubscribableChannel.subscribe(myStandaloneSubscriptionMessageHandler);
 ```
+
+In both scenarios, two in-memory registries need to be initialized and kept in-sync with the state of the FHIR Data Repository:
+* SearchParamRegistry: The list of active [Search Parameters](https://www.hl7.org/fhir/searchparameter.html) used by the FHIR Server (including custom search params and excluding disabled search params)
+* ActiveSubscriptionRegistry: The list of active [Subscriptions](https://www.hl7.org/fhir/subscription.html) that will be used to match incoming resources.
+
+The way these are initialized and synchronized works differently in the two scenarios:
+
