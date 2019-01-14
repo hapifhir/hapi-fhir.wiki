@@ -2,7 +2,7 @@ HAPI FHIR JPA Server 3.7 currently provides a mechanism for [registering interce
 
 Informed by unit test needs and end-user needs, this document proposes a similar interceptor mechanism for subscriptions.  As with other interceptors, boolean = true means continue processing, boolean = false mean stop processing.
 
-Here are the proposed interception points:
+Here are the three HAPI-FHIR subscription methods that would call registered interceptors:
 
 ## SubscriptionRegistry.registerSubscription(IIdType theId, IBaseResource theSubscription)
 The active subscription about be added to the in-memory SubscriptionRegistry:
