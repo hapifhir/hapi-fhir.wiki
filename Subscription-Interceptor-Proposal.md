@@ -9,7 +9,7 @@ The active subscription about be added to the in-memory SubscriptionRegistry:
 ```
 boolean incomingSubscriptionPreProcessed(IIdType theId, IBaseResource theSubscription)
 ```
-After the CanonicalSubscription after it has been added to the SubscriptionRegistry:
+The CanonicalSubscription after it has been added to the SubscriptionRegistry:
 ```
 void incomingSubscriptionPostProcessed(CanonicalSubscription theSubscription)
 ```
