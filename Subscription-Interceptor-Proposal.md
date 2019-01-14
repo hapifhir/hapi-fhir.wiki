@@ -11,7 +11,7 @@ boolean incomingSubscriptionPreProcessed(IIdType theId, IBaseResource theSubscri
 ```
 The CanonicalSubscription after it has been added to the SubscriptionRegistry:
 ```
-void incomingSubscriptionPostProcessed(CanonicalSubscription theSubscription)
+void registeredSubscriptionPostProcessed(CanonicalSubscription theSubscription)
 ```
 
 ## SubscriptionMatchingSubscriber.matchActiveSubscriptionsAndDeliver(ResourceModifiedMessage theMsg)
