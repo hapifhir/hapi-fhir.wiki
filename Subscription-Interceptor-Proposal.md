@@ -6,7 +6,7 @@ Here are the proposed interception points:
 
 ## SubscriptionRegistry.registerSubscription(IIdType theId, IBaseResource theSubscription)
 - boolean incomingSubscriptionPreProcessed(IIdType theId, IBaseResource theSubscription)
-- CanonicalSubscription incomingSubscriptionPostProcessed(CanonicalSubscription theSubscription)
+- void incomingSubscriptionPostProcessed(CanonicalSubscription theSubscription)
 
 The CanonicalSubscription stored in the SubscriptionRegistry will be the value returned by incomingSubscriptionPostProcessed(CanonicalSubscription theSubscription)
 
