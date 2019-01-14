@@ -37,7 +37,7 @@ Parameters that will be added to the HTTP Client and HTTP Request (return null f
 ```
 Map<String, List<String>> preDeliverAddHttpClientParams(ResourceDeliveryMessage theMsg, CanonicalSubscription theSubscription, EncodingEnum thePayloadType, IGenericClient theClient, IBaseResource thePayloadResource)
 ```
-Headers that will be added to the HTTP Client:
+Headers that will be added to the HTTP Client (return null for none):
 ```
 List<ca.uhn.fhir.rest.client.api> preDeliverAddHttpHeaders(ResourceDeliveryMessage theMsg, CanonicalSubscription theSubscription, EncodingEnum thePayloadType, IGenericClient theClient, IBaseResource thePayloadResource)
 ```
