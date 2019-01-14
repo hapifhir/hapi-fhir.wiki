@@ -8,8 +8,6 @@ Here are the proposed interception points:
 - boolean incomingSubscriptionPreProcessed(IIdType theId, IBaseResource theSubscription)
 - void incomingSubscriptionPostProcessed(CanonicalSubscription theSubscription)
 
-The CanonicalSubscription stored in the SubscriptionRegistry will be the value returned by incomingSubscriptionPostProcessed(CanonicalSubscription theSubscription)
-
 ## SubscriptionMatchingSubscriber.matchActiveSubscriptionsAndDeliver(ResourceModifiedMessage theMsg)
 - boolean incomingResourcePreProcessed(ResourceModifiedMessage theMsg)
 - boolean subscriptionMatchBeforeDelivery(ResourceModifiedMessage theMsg, CanonicalSubscription theSubscription)
