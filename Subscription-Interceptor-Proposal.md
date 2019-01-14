@@ -4,9 +4,20 @@ Informed by unit test needs and end-user needs, this document proposes a similar
 
 Here are the proposed interception points:
 
-### SubscriptionMatchingSubscriber.matchActiveSubscriptionsAndDeliver(ResourceModifiedMessage theMsg)
-1. boolean incomingResourcePreProcessed(ResourceModifiedMessage theMsg)
-1. boolean subscriptionMatchBeforeDelivery(ResourceModifiedMessage theMsg, CanonicalSubscription theSubscription)
-1. void incomingResourcePostProcessed(ResourceModifiedMessage theMsg)
+## SubscriptionRegistry.registerSubscription(IIdType theId, IBaseResource theSubscription)
+- boolean incomingSubscriptionPreProcessed(IIdType theId, IBaseResource theSubscription)
+- CanonicalSubscription incomingSubscriptionPostProcessed(CanonicalSubscription theSubscription)
 
-### S
+The CanonicalSubscription stored in the SubscriptionRegistry will be the value returned by incomingSubscriptionPostProcessed(CanonicalSubscription theSubscription)
+
+## SubscriptionMatchingSubscriber.matchActiveSubscriptionsAndDeliver(ResourceModifiedMessage theMsg)
+- boolean incomingResourcePreProcessed(ResourceModifiedMessage theMsg)
+- boolean subscriptionMatchBeforeDelivery(ResourceModifiedMessage theMsg, CanonicalSubscription theSubscription)
+- void incomingResourcePostProcessed(ResourceModifiedMessage theMsg)
+
+## SubscriptionDeliveringRestHookSubscriber.doDelivery(ResourceDeliveryMessage theMsg, CanonicalSubscription theSubscription, EncodingEnum thePayloadType, IGenericClient theClient, IBaseResource thePayloadResource)
+- boolean incomingRequestPreProcessed(ResourceDeliveryMessage theMsg, CanonicalSubscription theSubscription, EncodingEnum thePayloadType, IGenericClient theClient, IBaseResource thePayloadResource)
+- Map<String, List<String>> preDeliverHttpClientParams()
+- List<ca.uhn.fhir.rest.client.api> preDeliverHttpHeaders()
+- void postDeliver(IHttpRequest request, IHttpResponse response)
+
