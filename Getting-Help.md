@@ -18,10 +18,10 @@ When asking questions on the HAPI FHIR Google Group (or on Zulip), please includ
 
 Please consider the following points of etiquette:
 
+* **Be As Brief As Possible**: Please make an effort to be concise. I can not stress this enough: If you post 10 pages of logs, your question will most likely be ignored. Please make an effort to pick out the relevant parts of the logs and include only those. If you are posting a code snippet, please remove absolutely everything from the code snippet that isn't necessary in order to demonstrate your issue. In the case of both logs and code, you should spend some time analyzing and figuring out what is relevant to the issue at hand and what is not. Remember, you are asking for someone to give up their own time to help you. Please respect their time.
 * If you find a solution to your problem (whether it is thanks to someone helping you or not) please post a follow-up indicating what the solution was, or even just mentioning that the proposed solution worked. Please remember that others are going to have the same problem, and are going to find your question in their search.
 * Do not post screenshots of console/terminal windows, as these are never useful in diagnosing an issue. If you are having build troubles or something similar, please find the relevant parts of the build log and include them directly (but only the relevant parts. Nobody wants to read 10 pages of build logs!)
 * If you are seeing an error when a client invokes your server, often it is more useful to check the server's log files and include them in your question.
-* Please make an effort to be concise. I can not stress this enough: If you post 10 pages of logs, your question will most likely be ignored. Please make an effort to pick out the relevant parts of the logs and include only those.
 
 Finally, please don't tell us that your question is super-urgent, or post the same question multiple times, or use all caps or bold font. HAPI FHIR is a free and open community project run by volunteers. If your problem is urgent, please consider buying a support package from [Smile CDR](https://smilecdr.com).
 
