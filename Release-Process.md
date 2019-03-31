@@ -1,4 +1,23 @@
-This page outlines the process for creating a new release of HAPI FHIR.
+# Creating a snapshot
+
+This section outlines the process for pushing a new snapshot build of HAPI FHIR.
+
+* Build HAPI FHIR
+
+```
+mvn clean install
+```
+
+* Assuming that passes, run a deploy. We skip the unit tests for this because the previous step passed and this avoids the possibility of intermittent failures causing mismatched versions.
+
+```
+mvn -Dmaven.test.skip clean deploy
+```
+
+
+# Creating a Release
+
+This section outlines the process for creating a new release of HAPI FHIR.
 
 * Make sure you have the latest version checked out
 
