@@ -84,14 +84,15 @@ nice -n 20 mvn -P ALLMODULES,DIST -Dgpg.passphrase=PASS -Dmaven.test.skip clean 
 mvn -P SITE site-deploy
 ```
 
-This will fail with the following output:
+The command above may fail with the following output:
 
 ```bash
 [ERROR] Failed to execute goal org.apache.maven.plugins:maven-scm-publish-plugin:1.1:publish-scm (scm-publish) on project hapi-fhir: Failed to delete removed files to SCM: Exception while executing SCM command. Error while executing command. Error while executing process. Cannot run program "/bin/sh" (in directory "/home/user/sites/scm/hapi-fhir"): error=7, Argument list too long -> [Help 1]
 ```
 
-* Navigate to `.../sites/scm/hapi-fhir`.
-* Commit and push
+* If the `mvn -P SITE site-deploy` command succeeded, the site is pushed and you can skip the next step. If it failed:
+   * Navigate to `.../sites/scm/hapi-fhir`.
+   * Commit and push
 
 ```
 git add .
