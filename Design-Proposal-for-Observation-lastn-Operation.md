@@ -21,6 +21,8 @@ The proposed high level approach is as follows:
   - Return a document listing all Observation code values in the repository.
 4. For $lastn operation, Observation resources identified by the Elasticsearch result document will be retrieved from database and a resource Bundle will be generated that includes the Observations identified in the Elasticsearch result document, ordered by Observation.code and then by Observation.effective ascending.
 
+![High Level Implementation](https://github.com/jamesagnew/hapi-fhir/wiki/images/HLD_observation_lastn_operation.svg)
+
 # API Design
 
 ## Lastn Operation
