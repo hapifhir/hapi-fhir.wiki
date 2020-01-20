@@ -1,7 +1,7 @@
 This page attempts to document the initial design for a scalable multitenancy strategy. This strategy will have several goals:
 
-* It can be used to provide logical secure segragation of data (i.e. user performs a search for "find all patients in tenant 123 with name = 'smith'", they should receive only results that actually belong to this tenent
-* It can be used to create logical partitions of data that can be 
+* It can be used to provide logical secure segregation of data (i.e. user performs a search for "find all patients in tenant 123 with name = 'smith'", they should receive only results that actually belong to this tenant
+* It can be used to create logical partitions of data that can be used to support partition-based archiving.  Note in this scenario, some prep work may be required to resolve references into the partition about to be dropped.
 
 The following tables are all related to an individual resource instance in the database:
 
@@ -17,7 +17,6 @@ The following tables are all related to an individual resource instance in the d
 * `HFJ_SPIDX_STRING`
 * `HFJ_SPIDX_TOKEN`
 * `HFJ_SPIDX_URI`
-
 
 
 
