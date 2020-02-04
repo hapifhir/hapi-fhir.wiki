@@ -24,3 +24,8 @@ The following tables are all related to an individual resource instance in the d
 
 Each of these tables would add a new `Integer` discriminator column called "tenant".  hapi-fhir clients can populate this column by setting `resource.setUserData("TENANT", value)` in a `PRESTORAGE` interceptor.  When persisting all the records associated with that resource, hapi-fhir will set the `TENANT` to this value from the populated `userData`.  If no `TENANT` is provided, hapi-fhir will default the value to 0.
 
+The key feature of this design is that:
+
+* Tenant selection will be done when a resource is created. User code will have ultimate discretion about which tenent a resource belongs to, so it might be decided based on a URL prefix, a header, a hidden attribute of the logged in user, etc.
+* It will be possible to perform searches that are strictly restricted to one tenent, but it will also be possible to perform searches that cross tenant boundaries (e.g. *the logged in user can access tenant A+B+C but not D*, or the *logged in user can access all tenants*)
+* Because all resource-relevant tables will have a consistent tenant identifier via the pair of new columns, it will be possible to perform sharding and partitioning strategies at the database level using this identifier as a key
