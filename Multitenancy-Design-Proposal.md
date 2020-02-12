@@ -22,7 +22,7 @@ The following tables are all related to an individual resource instance in the d
 
 ## Proposed Design
 
-Each of these tables would add a new `Integer` discriminator column called "tenant".  hapi-fhir clients can populate this column by setting `resource.setUserData("TENANT", value)` in a `PRESTORAGE` interceptor.  When persisting all the records associated with that resource, hapi-fhir will set the `TENANT` to this value from the populated `userData`.  If no `TENANT` is provided, hapi-fhir will default the value to 0.
+Each of these tables would add a new `Integer` discriminator column called "tenant" and a new "tenant_date" column.  hapi-fhir clients can populate these columns by setting `resource.setUserData("TENANT", value)` and `resource.setUserData("TENANT_DATE", value)` in a `PRESTORAGE` interceptor.  When persisting all the records associated with that resource, hapi-fhir will set the `TENANT` to this value from the populated `userData`.  If no `TENANT` is provided, hapi-fhir will default the value to 0.
 
 The key feature of this design is that:
 
