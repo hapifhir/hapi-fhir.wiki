@@ -19,6 +19,7 @@ The following tables are all related to an individual resource instance in the d
 * `HFJ_SPIDX_STRING`
 * `HFJ_SPIDX_TOKEN`
 * `HFJ_SPIDX_URI`
+* `HFJ_RES_LINK`
 
 ## Proposed Design
 
