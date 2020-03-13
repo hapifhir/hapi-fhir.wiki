@@ -2,9 +2,9 @@
 
 # Where can I ask questions or get help?
 
-We ask that any questions about how to use HAPI FHIR be directed to the <a href="https://groups.google.com/d/forum/hapi-fhir">HAPI FHIR Google Group</a>. This group is a great resource, with lots of helpful people who can assist. The HAPI FHIR developers are regular contributors to this group.
+We ask that any questions about how to use HAPI FHIR be directed to the <a href="https://groups.google.com/d/forum/hapi-fhir">HAPI FHIR Google Group</a>. This group is a great resource, with lots of helpful people who can assist. The HAPI FHIR developers are regular contributors to this group. The [HL7/FHIR Zulip](https://chat.fhir.org) is also a great resource, especially if your question is more about FHIR itself (as opposed to being about HAPI FHIR).
 
-Please do not email us at our personal email addressees with questions about how to use HAPI! We are much more likely to respond if you post your question in the group, since there are	a fixed number of hours in the day and we prefer to help in a place that benefits everyone. Also, please do not post a question on the <a href="https://github.com/jamesagnew/hapi-fhir/issues">GitHub Issue Tracker</a> unless you are sure it is actually a bug. If you're not sure whether you have a question or a bug, please post your question on the Google Group.
+Please do not email us at our personal email addressees (or send DMs, etc.) with questions about how to use HAPI! We are much more likely to respond if you post your question in the group, since there are a fixed number of hours in the day and we prefer to help in a place that benefits everyone. Also, please do not post a question on the <a href="https://github.com/jamesagnew/hapi-fhir/issues">GitHub Issue Tracker</a> unless you are sure it is actually a bug. If you're not sure whether you have a question or a bug, please post your question on the Google Group.
 
 <a name="asking_effective_questions"/>
 
@@ -20,7 +20,7 @@ Please consider the following points of etiquette:
 
 * **Be As Brief As Possible**: Please make an effort to be concise. I can not stress this enough: If you post 10 pages of logs, your question will most likely be ignored. Please make an effort to pick out the relevant parts of the logs and include only those.
   * If you are posting logs, please spend time trimming down the logs you provide so that you provide only things that are relevant. Stack traces are often particularly useful, as are any stack traces that happened before the one you are including.
-  * If you are posting a code snippet, please remove absolutely everything from the code snippet that isn't necessary in order to demonstrate your issue. 
+  * If you are posting a code snippet, please remove absolutely everything from the code snippet that isn't necessary in order to demonstrate your issue, and make sure that the snippet is complete enough that it can be run.
   * If you are providing a resource body / message payload, etc., trim out every field that is not relevant to demonstrating your issue. The way we solve issues within HAPI FHIR is to build test cases, and payloads with lots of irrelevant details make lousy test cases.
 * In the case of both logs and code, you should spend some time analyzing and figuring out what is relevant to the issue at hand and what is not. Remember, you are asking for someone who is probably a volunteer to give up their own time to help you. Please respect their time.
 * If you find a solution to your problem (whether it is thanks to someone helping you or not) please post a follow-up indicating what the solution was, or even just mentioning that the proposed solution worked. Please remember that others are going to have the same problem, and are going to find your question in their search.
