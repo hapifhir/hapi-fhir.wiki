@@ -42,7 +42,7 @@ When a new Pat/Prac resource is compared with all other resources of that type i
 
 ## Rules
 
-hapi-empi rules are managed via a single json document.  This document contains a version.  Links in the system derived from these rules are marked with this version.  The following configuration is stored in the rules:
+hapi-empi rules are managed via a single json document.  This document contains a version.  empi-links derived from these rules are marked with this version.  The following configuration is stored in the rules:
 
 * **resourceSearchParams**: These define fields which must match have at least one exact match before two resources are considered for matching.  This is like a list of "pre-searches" that find potential candidates for matches, to avoid the expensive operation of running the match score calculation on all resources in the system.  E.g. you may only wish to consider matching two Patients if they either share at least one identifier in common or have the same birthday.
 ```json
