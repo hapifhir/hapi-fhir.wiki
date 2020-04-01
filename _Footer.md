@@ -47,4 +47,18 @@ hapi-empi rules are managed via a single json document.  This document contains 
 
 1. **filterSearchParams** When searching for matches, only resources that match this filter will be considered.  E.g. you may wish to only search for Patients for which active=true.
 
-1. ... document the rest
+1. **matchFields** Once the search returns, each matchField defines a name, distance metric, a success threshold, a resource type, and resource path to check. For example: 
+```json
+{
+    "name" : "patient-given",
+    "resourceType" : "Patient",
+    "resourcePath" : "name.given",
+    "metric" : "COSINE",
+    "matchThreshold" : 0.8
+}
+```
+
+1. **weightMap** A map which converts combinations of successful matchFields into a scalar score for overall matching of a given pair of records. 
+
+1. **noMatchThreshold**, **matchThreshold**: If the weightMap score is above the matchThreshold, it is a MATCH. If between noMatchThreshold and matchThreshold it is a probable match. If it is below the noMatchThreshold, it is not a match. 
+
