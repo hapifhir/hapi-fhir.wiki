@@ -1,5 +1,3 @@
-# hapi-empi
-
 This document describes how the proposed new hapi-empi feature will work.
 
 ## Design Principles
