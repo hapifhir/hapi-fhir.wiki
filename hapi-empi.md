@@ -6,7 +6,7 @@ Below are some simplifying principles hapi-empi enforces to reduce complexity an
 
 1. When empi is enabled on a hapi-fhir server, any Person resource in the repository that has the "hapi-empi" tag is now effectively read-only via the FHIR endpoint.  These Person resources are managed exclusively by hapi-empi.  Users can only directly change them via hapi-empi REST operations.  In most cases, users indirectly change them by creating and updating Patient and Practitioner ("Pat/Prac") resources.  For the rest of this document, assume "Person" refers to a "hapi-empi" tagged Person resource.
 
-1. Every ("Pat/Prac") resource in the system is linked to a Person resource unless that Patient or Practitioner has the "no-empi" tag.
+1. Every ("Pat/Prac") resource in the system is linked to a Person resource unless that Patient or Practitioner has the "no-empi" tag or it has POSSIBLE_MATCH links pending review.
 
 1. Every Pat/Prac in the system belongs to at most one Person resource.
 
