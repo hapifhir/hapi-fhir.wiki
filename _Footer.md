@@ -8,11 +8,11 @@ Below are some simplifying principles hapi-empi enforces to reduce complexity an
 
 1. When empi is enabled on a hapi-fhir server, any Person resource in the repository that has the "hapi-empi" tag is now effectively read-only via the FHIR endpoint.  These Person resources are managed exclusively by hapi-empi.  Users can only directly change them via hapi-empi REST operations.  In most cases, users indirectly change them by creating and updating Patient and Practitioner ("Pat/Prac") resources.  For the rest of this document, assume "Person" refers to a "hapi-empi" tagged Person resource.
 
-1. Every ("Pat/Prac") resource in the system will be linked to a Person resource unless that Patient or Practitioner has the "no-empi" tag.
+1. Every ("Pat/Prac") resource in the system is linked to a Person resource unless that Patient or Practitioner has the "no-empi" tag.
 
 1. Every Pat/Prac in the system belongs to at most one Person resource.
 
-1. The hapi-empi rules will define a single identifier system that holds the enterprise id ("EID").  If a Pat/Prac has an EID, then the Person it links to will always have the same EID.
+1. The hapi-empi rules define a single identifier system that holds the enterprise id ("EID").  If a Pat/Prac has an EID, then the Person it links to always has the same EID.
 
 1. Two different Person resources cannot have the same EID.
 
@@ -42,7 +42,7 @@ Below are some simplifying principles hapi-empi enforces to reduce complexity an
 
 hapi-empi rules are managed via a single json document.  This document contains a version.  Links in the system derived from these rules are marked with this version.  The following configuration is stored in the rules:
 
-* **resourceSearchParams**: These define fields which must match have at least one exact match before two resources will be considered for matching.  This is like a list of "pre-searches" that find potential candidates for matches, to avoid the expensive operation of running the match score calculation on all resources in the system.  E.g. you may only wish to consider matching two Patients if they either share at least one identifier in common or have the same birthday.
+* **resourceSearchParams**: These define fields which must match have at least one exact match before two resources are considered for matching.  This is like a list of "pre-searches" that find potential candidates for matches, to avoid the expensive operation of running the match score calculation on all resources in the system.  E.g. you may only wish to consider matching two Patients if they either share at least one identifier in common or have the same birthday.
 ```json
 [ {
     "resourceType" : "Patient",
@@ -53,7 +53,7 @@ hapi-empi rules are managed via a single json document.  This document contains 
 } ]
 ```
 
-* **filterSearchParams** When searching for matches, only resources that match this filter will be considered.  E.g. you may wish to only search for Patients for which active=true.
+* **filterSearchParams** When searching for matches, only resources that match this filter are considered.  E.g. you may wish to only search for Patients for which active=true.
 ```json
 [ {
     "resourceType" : "Patient",
