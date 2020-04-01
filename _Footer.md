@@ -44,7 +44,7 @@ When a new Pat/Prac resource is compared with all other resources of that type i
 
 hapi-empi rules are managed via a single json document.  This document contains a version.  empi-links derived from these rules are marked with this version.  The following configuration is stored in the rules:
 
-* **resourceSearchParams**: These define fields which must match have at least one exact match before two resources are considered for matching.  This is like a list of "pre-searches" that find potential candidates for matches, to avoid the expensive operation of running the match score calculation on all resources in the system.  E.g. you may only wish to consider matching two Patients if they either share at least one identifier in common or have the same birthday.
+* **resourceSearchParams**: These define fields which must have at least one exact match before two resources are considered for matching.  This is like a list of "pre-searches" that find potential candidates for matches, to avoid the expensive operation of running a match score calculation on all resources in the system.  E.g. you may only wish to consider matching two Patients if they either share at least one identifier in common or have the same birthday.
 ```json
 [ {
     "resourceType" : "Patient",
@@ -55,7 +55,7 @@ hapi-empi rules are managed via a single json document.  This document contains 
 } ]
 ```
 
-* **filterSearchParams** When searching for matches, only resources that match this filter are considered.  E.g. you may wish to only search for Patients for which active=true.
+* **filterSearchParams** When searching for match candidates, only resources that match this filter are considered.  E.g. you may wish to only search for Patients for which active=true.
 ```json
 [ {
     "resourceType" : "Patient",
@@ -64,7 +64,7 @@ hapi-empi rules are managed via a single json document.  This document contains 
 } ]
 ```
 
-* **matchFields** Once the search returns, each matchField defines a name, distance metric, a success threshold, a resource type, and resource path to check. For example: 
+* **matchFields** Once the match candidates have been found, they are then each assigned a match vector that marks which fields match.  The match vector is determined by a list of matchFields.  Each matchField defines a name, distance metric, a success threshold, a resource type, and resource path to check. For example: 
 ```json
 {
     "name" : "patient-given",
@@ -77,5 +77,5 @@ hapi-empi rules are managed via a single json document.  This document contains 
 
 * **weightMap** A map which converts combinations of successful matchFields into a scalar score for overall matching of a given pair of resources. 
 
-* **noMatchThreshold**, **matchThreshold**: If the weightMap score is above the matchThreshold, it is a MATCH. If between noMatchThreshold and matchThreshold it is a probable match. If it is below the noMatchThreshold, it is not a match. 
+* **noMatchThreshold**, **matchThreshold**: If the weightMap score is above the matchThreshold, it is a MATCH. If between noMatchThreshold and matchThreshold it is a PROBABLE_MATCH. If it is below the noMatchThreshold, it is a NO_MATCH. 
 
