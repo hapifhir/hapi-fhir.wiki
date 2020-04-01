@@ -4,12 +4,13 @@ This is a document describing how the new hapi-empi feature will work.
 
 ## Design Principles
 
-Below are some simplifying principles hapi-empi enforces to ensure data integrity.
+Below are some simplifying principles hapi-empi enforces to reduce complexity and ensure data integrity.
 
 1. Read-only hapi-empi Person resources
-When empi is enabled on a hapi-fhir server, any Person record in the repository having the "hapi-empi" tag will now effectively be read-only via the FHIR endpoint.  These Person records will be managed exclusively via the hapi-empi REST operations and created and updated automatically via the configured empi rules.
 
-1. Every Patient and Practitioner ("Pat/Prac") in the system will be linked to a Person record unless that Patient or Practitioner has the "no-empi" tag.
+When empi is enabled on a hapi-fhir server, any Person record in the repository that has the "hapi-empi" tag is now effectively read-only via the FHIR endpoint.  These Person records are managed exclusively by hapi-empi.  Users can only directly change them via hapi-empi REST operations.  In most cases, users indirectly change them by creating and updating Patient and Practitioner ("Pat/Prac") resources.
+
+1. Every ("Pat/Prac") resource in the system will be linked to a Person record unless that Patient or Practitioner has the "no-empi" tag.
 
 1. Every Pat/Prac in the system belongs to at most one Person record.
 
@@ -21,7 +22,7 @@ When empi is enabled on a hapi-fhir server, any Person record in the repository 
 
 ## Links
 
-1. hapi-empi manages empi-link records ("links") that link a Pat/Prac resource to a Person resource.  When these are created by matching rules, the links are marked as AUTO.  When the links are reviewed and updated manually, they are marked as MANUAL.
+1. hapi-empi manages empi-link records ("links") that link a Pat/Prac resource to a Person resource.  When these are changed by matching rules, the links are marked as AUTO.  When these links are changed manually, they are marked as MANUAL.
 
 1. Once a link has been manually assigned as NO_MATCH or MATCHED, the system will not change it.
 
@@ -33,11 +34,11 @@ When empi is enabled on a hapi-fhir server, any Person record in the repository 
 
 * No MATCHED and no PROBABLE_MATCHED outcomes -> a new Person record is created and linked to that Pat/Prac.  All fields are copied from the Pat/Prac to the Person.
 
-* All of the MATCHED Pat/Prac resources are already linked to the same Person -> a new Link is created between that Pat/Prac and that Person and is set to MATCHED.
+* All of the MATCHED Pat/Prac resources are already linked to the same Person -> a new Link is created between the new Pat/Prac and that Person and is set to MATCHED.
 
-* The MATCHED Pat/Prac resources link to more than one Person, hapi-empi links the Pat/Prac to the Person belonging to the Pat/Prac it had the highest matching score with.  All other Person resources will be marked as  POSSIBLE_DUPLICATE of this first Person.  These duplicates will be manually reviewed later and either merged or marked as NO_MATCH and the system will no longer consider them as POSSIBLE_DUPLICATE going forward.
+* The MATCHED Pat/Prac resources link to more than one Person -> link the Pat/Prac to the Person belonging to the Pat/Prac it had the highest matching score with.  All other Person resources are marked as POSSIBLE_DUPLICATE of this first Person.  These duplicates are manually reviewed later and either merged or marked as NO_MATCH and the system will no longer consider them as a POSSIBLE_DUPLICATE going forward.
 
-* Only PROBABLE_MATCH outcomes -> In this case, empi-link records are created with PROBABLE_MATCH outcome and await manual assignment to either NO_MATCH or MATCHED.
+* Only PROBABLE_MATCH outcomes -> In this case, empi-link records are created with PROBABLE_MATCH outcome and await manual assignment to either NO_MATCH or MATCHED.  Person resources are not changed.
 
 ## Rules
 
