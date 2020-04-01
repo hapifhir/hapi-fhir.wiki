@@ -32,7 +32,7 @@ Below are some simplifying principles hapi-empi enforces to reduce complexity an
 
 When a new Pat/Prac resource is compared with all other resources of that type in the repository, there are four possible cases:
 
-* CASE 1: No MATCHED and no PROBABLE_MATCHED outcomes -> a new Person resource is created and linked to that Pat/Prac.  All fields are copied from the Pat/Prac to the Person.
+* CASE 1: No MATCHED and no PROBABLE_MATCHED outcomes -> a new Person resource is created and linked to that Pat/Prac.  All fields are copied from the Pat/Prac to the Person.  If the incoming resource has an EID, it is copied to the Person.  Otherwise a new unique uuid is created and used as the EID.
 
 * CASE 2: All of the MATCHED Pat/Prac resources are already linked to the same Person -> a new Link is created between the new Pat/Prac and that Person and is set to MATCHED.
 
