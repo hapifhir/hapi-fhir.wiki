@@ -47,4 +47,4 @@ hapi-empi rules are managed via a single json document.  This document contains 
 
 1. **filterSearchParams** When searching for matches, only resources that match this filter will be considered.  E.g. you may wish to only search for Patients for which active=true.
 
-
+1. ... document the rest
