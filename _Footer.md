@@ -43,4 +43,8 @@ When empi is enabled on a hapi-fhir server, any Person record in the repository 
 
 hapi-empi rules are managed via a single json document.  This document contains a version.  Links in the system derived from these rules are marked with this version.  The following configuration is stored in the rules:
 
-1. 
+1. **resourceSearchParams**: These define fields which must match have at least one exact match before two resources will be considered for matching.  This is like a list of "pre-searches" that find potential candidates for matches, to avoid the expensive operation of running the match score calculation on all resources in the system.  E.g. you may only wish to consider matching two Patients if they either share at least one identifier in common or have the same birthday.
+
+1. **filterSearchParams** When searching for matches, only resources that match this filter will be considered.  E.g. you may wish to only search for Patients for which active=true.
+
+
