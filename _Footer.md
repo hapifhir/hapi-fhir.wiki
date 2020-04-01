@@ -41,6 +41,6 @@ When empi is enabled on a hapi-fhir server, any Person record in the repository 
 
 ## Rules
 
-1. hapi-empi rules are managed via a single json document.  This document contains a version.  Links in the system derived from these rules are marked with this version.
+hapi-empi rules are managed via a single json document.  This document contains a version.  Links in the system derived from these rules are marked with this version.  The following configuration is stored in the rules:
 
 1. 
