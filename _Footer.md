@@ -6,9 +6,7 @@ This is a document describing how the new hapi-empi feature will work.
 
 Below are some simplifying principles hapi-empi enforces to reduce complexity and ensure data integrity.
 
-1. Read-only hapi-empi Person resources
-
-When empi is enabled on a hapi-fhir server, any Person record in the repository that has the "hapi-empi" tag is now effectively read-only via the FHIR endpoint.  These Person records are managed exclusively by hapi-empi.  Users can only directly change them via hapi-empi REST operations.  In most cases, users indirectly change them by creating and updating Patient and Practitioner ("Pat/Prac") resources.
+1. When empi is enabled on a hapi-fhir server, any Person record in the repository that has the "hapi-empi" tag is now effectively read-only via the FHIR endpoint.  These Person records are managed exclusively by hapi-empi.  Users can only directly change them via hapi-empi REST operations.  In most cases, users indirectly change them by creating and updating Patient and Practitioner ("Pat/Prac") resources.
 
 1. Every ("Pat/Prac") resource in the system will be linked to a Person record unless that Patient or Practitioner has the "no-empi" tag.
 
