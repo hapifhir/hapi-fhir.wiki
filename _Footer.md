@@ -25,13 +25,17 @@ When empi is enabled on a hapi-fhir server, any Person record in the repository 
 
 ## Links
 
+1. hapi-empi manages links from a Pat/Prac resource to a Person resource.  When these are created by matching rules, the links are marked as AUTO.  When the links are reviewed and updated manually, they are marked as MANUAL.
+
+1. Once a link has been manually assigned as NO_MATCH or MATCHED, the system will not change it.
+
 1. When a new Pat/Prac resource is created/updated then it is compared to all other Pat/Prac resources in the repository.  The outcome of each of these comparisons is either NO_MATCH, PROBABLE_MATCH or MATCHED.  
 
-1. If there are no MATCHED and no PROBABLE_MATCHED outcomes, then a new Person record will be created and linked to that Pat/Prac.  All demographic data will be copied from the Pat/Prac to the Person, including identifiers.
+1. If there are no MATCHED and no PROBABLE_MATCHED outcomes, then a new Person record is created and linked to that Pat/Prac.  All fields are copied from the Pat/Prac to the Person.
 
-1. If all of the MATCHED Pat/Prac resources are already linked to the same Person, then a new Link will be created between that Pat/Prac and that Person and set to MATCHED.
+1. If all of the MATCHED Pat/Prac resources are already linked to the same Person, then a new Link is created between that Pat/Prac and that Person and is set to MATCHED.
 
-1. If the MATCHED Pat/Prac resources are already linked to more than on Person, hapi-empi will link the Person with the strongest match and mark those two Person resources as a POSSIBLE_DUPLICATE.  These will be manually reviewed later and merged if necessary.
+1. If the MATCHED Pat/Prac resources link to more than one Person, hapi-empi links the Pat/Prac to the Person belonging to the Pat/Prac it had the highest matching score with.  All other Person resources will be marked as  POSSIBLE_DUPLICATE of this first Person.  These duplicates will be manually reviewed later and either merged or marked as NO_MATCH and the system will no longer consider them as POSSIBLE_DUPLICATE going forward.
 
 1. When the outcome is MATCHED, it is linked to a Person record.  In the case of PROBABLE_MATCH, it is not linked to a Person record, and it is expected that manual review will either change the outcome to either NO_MATCH or MATCHED.
 
