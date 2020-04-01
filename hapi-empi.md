@@ -8,7 +8,7 @@ Below are some simplifying principles hapi-empi enforces to reduce complexity an
 
 1. Every ("Pat/Prac") resource in the system is linked to a Person resource unless that Patient or Practitioner has the "no-empi" tag or it has POSSIBLE_MATCH links pending review.
 
-1. Every Pat/Prac in the system belongs to at most one Person resource.
+1. Every Pat/Prac in the system links to at most one Person resource.
 
 1. The hapi-empi rules define a single identifier system that holds the enterprise id ("EID").  If a Pat/Prac has an EID, then the Person it links to always has the same EID.
 
