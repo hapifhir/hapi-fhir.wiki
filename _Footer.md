@@ -46,22 +46,22 @@ hapi-empi rules are managed via a single json document.  This document contains 
 
 * **resourceSearchParams**: These define fields which must match have at least one exact match before two resources will be considered for matching.  This is like a list of "pre-searches" that find potential candidates for matches, to avoid the expensive operation of running the match score calculation on all resources in the system.  E.g. you may only wish to consider matching two Patients if they either share at least one identifier in common or have the same birthday.
 ```json
-"resourceSearchParams" : [ {
+[ {
 		"resourceType" : "Patient",
 		"searchParam" : "birthdate"
 	}, {
 		"resourceType" : "Patient",
 		"searchParam" : "identifier"
-	} ]
+} ]
 ```
 
 * **filterSearchParams** When searching for matches, only resources that match this filter will be considered.  E.g. you may wish to only search for Patients for which active=true.
 ```json
-"filterSearchParams" : [ {
+[ {
 		"resourceType" : "Patient",
 		"searchParam" : "active",
 		"fixedValue" : "true"
-	} ]
+} ]
 ```
 
 * **matchFields** Once the search returns, each matchField defines a name, distance metric, a success threshold, a resource type, and resource path to check. For example: 
