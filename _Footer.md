@@ -1,6 +1,6 @@
 # hapi-empi
 
-This is a document describing how the new hapi-empi feature will work.
+This document described how the proposed new hapi-empi feature will work.
 
 ## Design Principles
 
