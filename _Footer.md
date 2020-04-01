@@ -30,6 +30,8 @@ Below are some simplifying principles hapi-empi enforces to reduce complexity an
 
 ### Possible rule match outcomes:
 
+When a new Pat/Prac resource is compared with all other resources of that type in the repository, there are four possible outcomes:
+
 * No MATCHED and no PROBABLE_MATCHED outcomes -> a new Person resource is created and linked to that Pat/Prac.  All fields are copied from the Pat/Prac to the Person.
 
 * All of the MATCHED Pat/Prac resources are already linked to the same Person -> a new Link is created between the new Pat/Prac and that Person and is set to MATCHED.
