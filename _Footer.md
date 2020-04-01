@@ -6,11 +6,11 @@ This is a document describing how the new hapi-empi feature will work.
 
 Below are some simplifying principles hapi-empi enforces to reduce complexity and ensure data integrity.
 
-1. When empi is enabled on a hapi-fhir server, any Person record in the repository that has the "hapi-empi" tag is now effectively read-only via the FHIR endpoint.  These Person records are managed exclusively by hapi-empi.  Users can only directly change them via hapi-empi REST operations.  In most cases, users indirectly change them by creating and updating Patient and Practitioner ("Pat/Prac") resources.  For the rest of this document, assume "Person" refers to a "hapi-empi" tagged Person resource.
+1. When empi is enabled on a hapi-fhir server, any Person resource in the repository that has the "hapi-empi" tag is now effectively read-only via the FHIR endpoint.  These Person resources are managed exclusively by hapi-empi.  Users can only directly change them via hapi-empi REST operations.  In most cases, users indirectly change them by creating and updating Patient and Practitioner ("Pat/Prac") resources.  For the rest of this document, assume "Person" refers to a "hapi-empi" tagged Person resource.
 
-1. Every ("Pat/Prac") resource in the system will be linked to a Person record unless that Patient or Practitioner has the "no-empi" tag.
+1. Every ("Pat/Prac") resource in the system will be linked to a Person resource unless that Patient or Practitioner has the "no-empi" tag.
 
-1. Every Pat/Prac in the system belongs to at most one Person record.
+1. Every Pat/Prac in the system belongs to at most one Person resource.
 
 1. The hapi-empi rules will define a single identifier system that holds the enterprise id ("EID").  If a Pat/Prac has an EID, then the Person it links to will always have the same EID.
 
@@ -30,7 +30,7 @@ Below are some simplifying principles hapi-empi enforces to reduce complexity an
 
 ### Possible rule match outcomes:
 
-* No MATCHED and no PROBABLE_MATCHED outcomes -> a new Person record is created and linked to that Pat/Prac.  All fields are copied from the Pat/Prac to the Person.
+* No MATCHED and no PROBABLE_MATCHED outcomes -> a new Person resource is created and linked to that Pat/Prac.  All fields are copied from the Pat/Prac to the Person.
 
 * All of the MATCHED Pat/Prac resources are already linked to the same Person -> a new Link is created between the new Pat/Prac and that Person and is set to MATCHED.
 
@@ -73,7 +73,7 @@ hapi-empi rules are managed via a single json document.  This document contains 
 }
 ```
 
-* **weightMap** A map which converts combinations of successful matchFields into a scalar score for overall matching of a given pair of records. 
+* **weightMap** A map which converts combinations of successful matchFields into a scalar score for overall matching of a given pair of resources. 
 
 * **noMatchThreshold**, **matchThreshold**: If the weightMap score is above the matchThreshold, it is a MATCH. If between noMatchThreshold and matchThreshold it is a probable match. If it is below the noMatchThreshold, it is not a match. 
 
