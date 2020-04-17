@@ -22,7 +22,7 @@ Below are some simplifying principles hapi-empi enforces to reduce complexity an
 
 1. Once a link has been manually assigned as NO_MATCH or MATCHED, the system will not change it.
 
-1. When a new Pat/Prac resource is created/updated then it is compared to all other Pat/Prac resources in the repository.  The outcome of each of these comparisons is either NO_MATCH, PROBABLE_MATCH or MATCHED.
+1. When a new Pat/Prac resource is created/updated then it is compared to all other Pat/Prac resources in the repository.  The outcome of each of these comparisons is either NO_MATCH, POSSIBLE_MATCH or MATCHED.
 
 1. Whenever a MATCHED link is established between a Pat/Prac resource and a Person resource, that Pat/Prac is always added to that Person resource links.  All MATCHED links have corresponding Person resource links and all Person resource links have corresponding MATCHED empi-link records.  You can think of the fields of the empi-link records as extra meta-data associated with each Person.link.target.
 
@@ -30,13 +30,13 @@ Below are some simplifying principles hapi-empi enforces to reduce complexity an
 
 When a new Pat/Prac resource is compared with all other resources of that type in the repository, there are four possible cases:
 
-* CASE 1: No MATCHED and no PROBABLE_MATCHED outcomes -> a new Person resource is created and linked to that Pat/Prac.  All fields are copied from the Pat/Prac to the Person.  If the incoming resource has an EID, it is copied to the Person.  Otherwise a new unique uuid is created and used as the EID.
+* CASE 1: No MATCHED and no POSSIBLE_MATCHED outcomes -> a new Person resource is created and linked to that Pat/Prac.  All fields are copied from the Pat/Prac to the Person.  If the incoming resource has an EID, it is copied to the Person.  Otherwise a new unique uuid is created and used as the EID.
 
 * CASE 2: All of the MATCHED Pat/Prac resources are already linked to the same Person -> a new Link is created between the new Pat/Prac and that Person and is set to MATCHED.
 
-* CASE 3: The MATCHED Pat/Prac resources link to more than one Person -> Mark all links as PROBABLE_MATCHED.  All other Person resources are marked as POSSIBLE_DUPLICATE of this first Person.  These duplicates are manually reviewed later and either merged or marked as NO_MATCH and the system will no longer consider them as a POSSIBLE_DUPLICATE going forward.
+* CASE 3: The MATCHED Pat/Prac resources link to more than one Person -> Mark all links as POSSIBLE_MATCHED.  All other Person resources are marked as POSSIBLE_DUPLICATE of this first Person.  These duplicates are manually reviewed later and either merged or marked as NO_MATCH and the system will no longer consider them as a POSSIBLE_DUPLICATE going forward.
 
-* CASE 4: Only PROBABLE_MATCH outcomes -> In this case, empi-link records are created with PROBABLE_MATCH outcome and await manual assignment to either NO_MATCH or MATCHED.  Person resources are not changed.
+* CASE 4: Only POSSIBLE_MATCH outcomes -> In this case, empi-link records are created with POSSIBLE_MATCH outcome and await manual assignment to either NO_MATCH or MATCHED.  Person resources are not changed.
 
 ## Rules
 
@@ -75,5 +75,5 @@ hapi-empi rules are managed via a single json document.  This document contains 
 
 * **weightMap** A map which converts combinations of successful matchFields into a scalar score for overall matching of a given pair of resources. 
 
-* **noMatchThreshold**, **matchThreshold**: If the weightMap score is above the matchThreshold, it is a MATCH. If between noMatchThreshold and matchThreshold it is a PROBABLE_MATCH. If it is below the noMatchThreshold, it is a NO_MATCH. 
+* **noMatchThreshold**, **matchThreshold**: If the weightMap score is above the matchThreshold, it is a MATCH. If between noMatchThreshold and matchThreshold it is a POSSIBLE_MATCH. If it is below the noMatchThreshold, it is a NO_MATCH. 
 
