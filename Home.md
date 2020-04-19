@@ -4,6 +4,7 @@ Welcome to the hapi-fhir wiki!
 * [Release Process](Release-Process)
 * [Contributing](Contributing)
 * [Website Style Guide](Website-Style-Guide)
+* [Writing Documentation](Writing-Documentation)
 
 Temporary pages:
 
