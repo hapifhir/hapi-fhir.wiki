@@ -86,6 +86,5 @@ Note that in all the above json, valid options for `resourceType` are `Patient`,
     "given-name,last-name" : "MATCH"
 }
 ```
-* **noMatchThreshold**, **matchThreshold**: If the weightMap score is above the matchThreshold, it is a MATCH. If between noMatchThreshold and matchThreshold it is a POSSIBLE_MATCH. If it is below the noMatchThreshold, it is a NO_MATCH. 
 
 * **eidSystem**: The external EID system that the HAPI-EMPI system should expect to see on incoming Pat/Prac resources. Must be a valid URI. 
