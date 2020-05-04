@@ -89,3 +89,11 @@ This will result in the HTML:
 <a name="my-section"/>
 <h1>This is a section</h1>
 ```
+
+# Referencing Enums
+
+Use the following custom tag in order to get compile-time checking of enum values.
+
+```html
+<cdr:enum cdr:class="com.company.EnumClassName" cdr:name="ENUM_VALUE"/>
+```
