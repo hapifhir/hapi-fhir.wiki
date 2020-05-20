@@ -97,3 +97,20 @@ Use the following custom tag in order to get compile-time checking of enum value
 ```html
 <cdr:enum cdr:class="com.company.EnumClassName" cdr:name="ENUM_VALUE"/>
 ```
+
+# Automatic Expiry / Failure
+
+Sometimes it is useful to write a comment about how something is new and subject to change, but you don't want that comment to stick around forever. In this case you can create a little "time bomb" that will fail the docs generation after a few releases. 
+
+To do this add a tag like the following. Note that we drop the point release from the version, and that the build will fail as soon as the version is incremented to a minor version *after* the given string.
+
+HAPI FHIR:
+```xml
+<cdr:fail cdr:afterVersion="4.2"/> 
+```
+
+Smile CDR:
+```xml
+<cdr:fail cdr:afterVersion="2020.08"/> 
+```
+
