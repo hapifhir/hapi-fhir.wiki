@@ -40,7 +40,6 @@ http://try.smilecdr.com:8000/Patient
 
 To embed a code snippet that is sourced from a source file elsewhere in the codebase, first create a snippet comment in your source file somewhere, e.g.:
 
-<pre>
 ```javascript
 // START SNIPPET: livebundle_example_earliestThreeByPathKeeper
 function earliestThreeByPathKeeper() {
@@ -49,8 +48,8 @@ function earliestThreeByPathKeeper() {
 
 	return LiveBundleKeeperFactory.newEarliestByPath(pathToOrderDate, 3);
 }
+// END SNIPPET: livebundle_example_earliestThreeByPathKeeper
 ```
-</pre>
 
 Then in the docs, use the following syntax to include that snippet (using the path to the file relative to the root of the project):
 
@@ -113,4 +112,14 @@ Smile CDR:
 ```xml
 <cdr:fail cdr:afterVersion="2020.08"/> 
 ```
+
+# Referencing Menus
+
+When referencing navigating through menus, use the following syntax. The ` -> ` part will be transformed into a stylized chevron during rendering.
+
+```
+File -> Options -> Add File...
+```
+
+
 
