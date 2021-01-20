@@ -180,3 +180,8 @@ mvn -P DIST,ALLMODULES -Dgpg.passphrase=PASSWORD clean deploy
 * Upload the release files, which will appear in `hapi-fhir-dist/target` after running the Maven build command above.
 
 ## Tag the version in GitHub
+
+## How to create a GPG Passphrase
+
+`gpg --full-gen-key`
+Make sure to enter a passphrase. This passphrase is used in the above deploy commands.
