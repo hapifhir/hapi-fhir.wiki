@@ -150,7 +150,7 @@ You should also make the following changes, and commit them to master as well:
 type: fix
 issue: 1234
 title: A severe bug caused HAPI FHIR to set your house on fire if you look at it funny.
-backport: 5.2.0
+backport: 5.2.1
 ```
 
 Make sure that these changes are committed in **master** - We will backport them to the point release branch too, but we want them to appear in the changelog for all time so they need to be in master as well.
