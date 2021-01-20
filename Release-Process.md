@@ -15,9 +15,9 @@ mvn -Dmaven.test.skip clean deploy
 ```
 
 
-# Creating a Release
+# Creating a Major or Minor Release
 
-This section outlines the process for creating a new release of HAPI FHIR.
+This section outlines the process for creating a new release of HAPI FHIR. This includes major releases (e.g. 5.0.0) and minor releases (e.g. 5.1.0) and is the process we follow once per quarter.
 
 * Make sure you have the latest version checked out
 
@@ -130,3 +130,53 @@ git push
 ```
 
 Hurrah!
+
+
+# Creating a Point Release
+
+Point releases in HAPI FHIR (e.g. 5.2.1) are based on a Major or Minor release but with specific fixes backported.
+
+## Prepare Git Master
+
+On git `master`, make sure your fix is committed. Ideally it should be merged with a squashed merge so that you can also cherry-pick it onto the point release branch.
+
+You should also make the following changes, and commit them to master as well:
+
+* Add the new point version to `VersionEnum`
+* Add a backport tag to any relevant changelog YAML files that are being backported. For example, say you will be backporting a fix from `5.3.0` into `5.2.1`, the changelog entry YAML file should be in the 5.3.0 changelog directory, but with an extra tag indicating that this fix was backported. This could look like:
+
+```yaml
+---
+type: fix
+issue: 1234
+title: A severe bug caused HAPI FHIR to set your house on fire if you look at it funny.
+backport: 5.2.0
+```
+
+Make sure that these changes are committed in **master** - We will backport them to the point release branch too, but we want them to appear in the changelog for all time so they need to be in master as well.
+
+## Create the point release branch
+
+The release branch will follow the naming scheme `rel_x_x` (e.g. rel_5_2). Check if this branch exists. It may not exist if there hasn't been a point release for the current major/minor in which case you will need to create it. To create it:
+
+* Checkout the tag for the appropriate major/minor: `git checkout v5.2.0`
+* Create a branch from the tag: `git checkout -b rel_5_2`
+
+## Backport your fixes
+
+* Copy your fixes to the release branch. Ideally using a git cherry-pick.
+* Make sure your fixes are committed to the release branch. 
+
+## Publish
+
+* Build the release and publish to Maven Central
+
+```
+mvn -P DIST,ALLMODULES -Dgpg.passphrase=PASSWORD clean deploy
+```
+
+* Log into https://oss.sonatype.org/ and publish the release
+* Log into the [GitHub Releases Section](https://github.com/hapifhir/hapi-fhir/releases) and draft a new release. Make sure to pick the release branch instead of `master` and give it a tag like `v5.2.1`.
+* Upload the release files, which will appear in `hapi-fhir-dist/target` after running the Maven build command above.
+
+## Tag the version in GitHub
