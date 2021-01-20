@@ -204,8 +204,8 @@ ssb   rsa3072 2021-01-20 [E]
 
 ### Upload your GPG public key
 ````
-> gpg –keyserver hkp://pgp.mit.edu –send-key ABC123ABC123ABC123ABC123
+> gpg –keyserver hkp://keys.gnupg.net –send-key ABC123ABC123ABC123ABC123
 
-gpg: sending key ABC123 to hkp://pgp.mit.edu
+gpg: sending key ABC123 to hkp://keys.gnupg.net
 ```
 
