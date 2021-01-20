@@ -209,3 +209,5 @@ ssb   rsa3072 2021-01-20 [E]
 gpg: sending key ABC123 to hkp://keys.gnupg.net
 ```
 
+For more details on GPG, see [this link](https://blog.sonatype.com/2010/01/how-to-generate-pgp-signatures-with-maven/)
+
