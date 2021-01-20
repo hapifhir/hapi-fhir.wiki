@@ -183,5 +183,29 @@ mvn -P DIST,ALLMODULES -Dgpg.passphrase=PASSWORD clean deploy
 
 ## How to create a GPG Passphrase
 
+### Create the key
 `gpg --full-gen-key`
+
 Make sure to enter a passphrase. This passphrase is used in the above deploy commands.
+
+### Find your key ID
+
+``
+
+```
+> gpg --list-secret-keys
+
+sec   rsa3072 2021-01-20 [SC]
+      ABC123ABC123ABC123ABC123
+uid           [ultimate] Gary Graham <garygrantgraham@gmail.com>
+ssb   rsa3072 2021-01-20 [E]
+
+```
+
+### Upload your GPG public key
+````
+> gpg –keyserver hkp://pgp.mit.edu –send-key ABC123ABC123ABC123ABC123
+
+gpg: sending key ABC123 to hkp://pgp.mit.edu
+```
+
