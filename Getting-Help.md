@@ -2,6 +2,8 @@
 
 # Where can I ask questions or get help?
 
+Naturally, your first stop should be the [HAPI FHIR Documentation](https://hapifhir.io/hapi-fhir/docs/). We pride ourselves on our documentation and have put quite a lot of effort into it. There are "getting started" pages that include working starter projects for several of the major features in the library.
+
 We ask that any questions about how to use HAPI FHIR be directed to the <a href="https://groups.google.com/d/forum/hapi-fhir">HAPI FHIR Google Group</a>. This group is a great resource, with lots of helpful people who can assist. The HAPI FHIR developers are regular contributors to this group. The [HL7/FHIR Zulip](https://chat.fhir.org) is also a great resource, especially if your question is more about FHIR itself (as opposed to being about HAPI FHIR).
 
 Please do not email us at our personal email addressees (or send DMs, etc.) with questions about how to use HAPI! We are much more likely to respond if you post your question in the group, since there are a fixed number of hours in the day and we prefer to help in a place that benefits everyone. Also, please do not post a question on the <a href="https://github.com/jamesagnew/hapi-fhir/issues">GitHub Issue Tracker</a> unless you are sure it is actually a bug. If you're not sure whether you have a question or a bug, please post your question on the Google Group.
