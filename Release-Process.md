@@ -157,10 +157,12 @@ Make sure that these changes are committed in **master** - We will backport them
 
 ## Create the point release branch
 
-The release branch will follow the naming scheme `rel_x_x` (e.g. rel_5_2). Check if this branch exists. It may not exist if there hasn't been a point release for the current major/minor in which case you will need to create it. To create it:
+The release branch will follow the naming scheme `rel_x_x` (e.g. `rel_5_2`). All point releases (i.e. tagged as `v5.2.0`, `v5.2.1`, `v5.2.2`, etc.) will be based off this branch, so it must be kept up to date with any fixes that go into this **5.2.x** stream of point releases. Any future point releases in this stream will first start by creating a new branch off of `rel_5_2`.
 
-* Checkout the tag for the appropriate major/minor: `git checkout v5.2.0`
-* Create a branch from the tag: `git checkout -b rel_5_2`
+Check if this branch exists. It may not exist if there hasn't been a point release for the current major/minor in which case you will need to create it. To create it:
+
+* Checkout the branch for the most recent/appropriate major/minor: `git checkout rel_5_1`
+* Create a new branch: `git checkout -b rel_5_2`
 
 ## Backport your fixes
 
@@ -176,10 +178,15 @@ mvn -P DIST,ALLMODULES -Dgpg.passphrase=PASSWORD clean deploy
 ```
 
 * Log into https://oss.sonatype.org/ and publish the release
-* Log into the [GitHub Releases Section](https://github.com/hapifhir/hapi-fhir/releases) and draft a new release. Make sure to pick the release branch instead of `master` and give it a tag like `v5.2.1`.
+* Log into the [GitHub Releases Section](https://github.com/hapifhir/hapi-fhir/releases) and draft a new release. Make sure to pick the release branch instead of `master` and give it a tag like `v5.2.3`.
 * Upload the release files, which will appear in `hapi-fhir-dist/target` after running the Maven build command above.
 
 ## Tag the version in GitHub
+
+`git tag v5.2.3`
+
+`git push origin --tags`
+
 
 ## How to create a GPG Passphrase
 
