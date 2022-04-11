@@ -5,6 +5,7 @@ Welcome to the hapi-fhir wiki!
 * [Contributing](Contributing)
 * [Website Style Guide](Website-Style-Guide)
 * [Writing Documentation](Writing-Documentation)
+* [Batch2 Jobs](Batch2-Jobs)
 
 Temporary pages:
 
