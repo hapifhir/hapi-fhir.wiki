@@ -6,6 +6,7 @@ Welcome to the hapi-fhir wiki!
 * [Website Style Guide](Website-Style-Guide)
 * [Writing Documentation](Writing-Documentation)
 * [Batch2 Jobs](Batch2-Jobs)
+* [Adding New ERROR Message Codes](Bumping-Error-Code)
 
 Temporary pages:
 
