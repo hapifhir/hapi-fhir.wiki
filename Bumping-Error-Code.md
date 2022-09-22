@@ -1,0 +1,11 @@
+# Bumping Error Code Value in HAPI FHIR
+
+## Active changes
+| status | code value | dev name | hapi branch |
+|--------|---------|----------|-------------|
+| merged | 2141 | Steven Li | 4030-bulk-export-to-support-fhir-basepatientid$export-endpoint |
+
+HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
+
+## Process
+If you're adding new lines of code that throws errors and uses `Msg.code`, please update this table in a new column with the latest code value you have used up to, your name, status of the MR, and the branch it's in.
