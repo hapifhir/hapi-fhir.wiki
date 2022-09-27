@@ -4,6 +4,7 @@
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
 | merged | 2141 | Steven Li | 4030-bulk-export-to-support-fhir-basepatientid$export-endpoint |
+| merged | 2142 | Ken | khs-20220927-mutator-remove |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
