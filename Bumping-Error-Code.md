@@ -7,7 +7,7 @@
 | pending | 2144 | Ken | khs-20220927-mutator-remove |
 | pending | 2145 | JA | ja_20220926_sharded_db |
 | merged | 2146 | Samuel Lee | 4133-extend-$member-match-to-validate-matched-patient |
-| merged | 2147 | Samuel Lee | 4153-extend-$member-match-operation-to-store-consent-resource-if-matched |
+| pending | 2147 | Samuel Lee | 4153-extend-$member-match-operation-to-store-consent-resource-if-matched |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
