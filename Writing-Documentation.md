@@ -135,7 +135,9 @@ Example tables show a document or payload, with annotated sections highlighted.
 
 See the JSON Encoding example here to see what this looks like: https://smilecdr.com/docs/fhir_standard/fhir_introduction.html#the-json-format
 
-Example tables start with a line containing only `{{START-EXAMPLE-TABLE}}` followed by a line containing only <code>```</code>. They end with a line containing only <code>```</code> followed by a line containing only `{{END-EXAMPLE-TABLE}}`.
+Example tables start with a line containing only `{{START-EXAMPLE-TABLE}}` followed by a line containing only <code>```</code>. 
+
+They end with a line containing only <code>```</code> followed by a line containing only `{{END-EXAMPLE-TABLE}}`.
 
 Within the document, annotated sections are demarcated by a line containing `{{START-LABEL: some annotation text}}` and ended by a line containing `{{END-LABEL}}`. If an annotated section is immediately followed by another annotated section, you can skip the END-LABEL line.
 
