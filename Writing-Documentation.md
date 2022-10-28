@@ -36,6 +36,14 @@ http://try.smilecdr.com:8000/Patient
 ```
 </pre>
 
+You can also include an HTTP verb in URL snippets:
+
+<pre>
+```url
+PUT http://example.com/Patient/123
+```
+</pre>
+
 # Embedding Snippets
 
 To embed a code snippet that is sourced from a source file elsewhere in the codebase, first create a snippet comment in your source file somewhere, e.g.:
@@ -121,5 +129,57 @@ When referencing navigating through menus, use the following syntax. The ` -> ` 
 File -> Options -> Add File...
 ```
 
+# Example Tables
 
+Example tables show a document or payload, with annotated sections highlighted.
 
+See the JSON Encoding example here to see what this looks like: https://smilecdr.com/docs/fhir_standard/fhir_introduction.html#the-json-format
+
+Example tables start with a line containing only `{{START-EXAMPLE-TABLE}}` followed by a line containing only <code>```</code>. They end with a line containing only <code>```</code> followed by a line containing only `{{END-EXAMPLE-TABLE}}`.
+
+Within the document, annotated sections are demarcated by a line containing `{{START-LABEL: some annotation text}}` and ended by a line containing `{{END-LABEL}}`. If an annotated section is immediately followed by another annotated section, you can skip the END-LABEL line.
+
+The following source shows an example:
+
+<pre>
+{{START-EXAMPLE-TABLE}}
+```
+{
+  "resourceType": "Observation",
+  "id": "O1",
+  "contained": [
+{{START-LABEL: Contained Patient resource within Observation resource}}
+    {
+      "resourceType": "Patient",
+      "id": "pat",
+      "name": [ {
+        "family": "Smith",
+        "given": [ "John" ]
+      } ], 
+      "birthDate": "1980-07-22"
+    } 
+{{END-LABEL}}
+  ],
+  "subject": {
+{{START-LABEL: Fragment reference to contained resource}}
+    "reference": "#pat"
+{{END-LABEL}}
+  },
+  "status": "final",
+  "code": {
+    "coding": [ {
+      "system": "http://loinc.org",
+      "code": "29463-7",
+      "display": "Body Weight"
+    } ]
+  },
+  "valueQuantity": {
+    "value": 67.1,
+    "unit": "kg",
+    "system": "http://unitsofmeasure.org",
+    "code": "kg"
+  }
+}
+```
+{{END-EXAMPLE-TABLE}}
+</pre>
