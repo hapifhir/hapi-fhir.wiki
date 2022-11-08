@@ -10,7 +10,7 @@
 | pending | 2147 | Samuel Lee | 4153-extend-$member-match-operation-to-store-consent-resource-if-matched |
 | marged | 2148-2151 | JA | ja_20220621_add_r4b |
 | pending | 2152-2153 | KS | ks-20221020-migrate-lock-simple |
-| pending | 2154-2196 | JA | ja_20221101_4206_concept_reindex_job_fails |
+| pending | 2154-2199 | JA | ja_20221101_4206_concept_reindex_job_fails |
 
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
