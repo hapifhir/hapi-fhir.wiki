@@ -36,7 +36,7 @@ http://try.smilecdr.com:8000/Patient
 ```
 </pre>
 
-You can also include an HTTP verb in URL snippets:
+You can also include an HTTP verb in URL snippets (the renderer will format the verb as a nice little box next to the URL, and won't include it in the `<a>` tag:
 
 <pre>
 ```url
