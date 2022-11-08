@@ -2,6 +2,22 @@
 
 This page describes various markdown features that can be used within HAPI FHIR and Smile CDR documentation.
 
+# Markdown Support
+
+Most markdown syntax is supported by the renderer, including GitHub-Flavored-Markdown features.
+
+## Multiline Snippets
+
+We use [Prism.JS](https://prismjs.com/) to render multiline snippets. The syntax begins with <code>&#96;&#96;&#96;[language]</code> and ends with <code>&#96;&#96;&#96;</code>. See the list of languages [here](https://prismjs.com/#supported-languages). Example:
+
+<pre>
+```json
+{
+   "key": "value"
+}
+```
+</pre>
+
 # Embedding URLs
 
 A URL snippet can be performed using any of the following styles:
