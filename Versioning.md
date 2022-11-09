@@ -1,4 +1,6 @@
-# Current Versioning System
+HAPI-FHIR uses [Semantic Versioning](https://semver.org/).
+
+# Versioning System 6.3.x+
 
 Starting November 2022 (HAPI-FHIR 6.3) HAPI-FHIR adopted a new version convention.
 
@@ -14,16 +16,18 @@ E.g. 6.4.12
 
 e.g. 6.3.27-SNAPSHOT
 
-# Prior Versioning System
+# Versioning System 1.0.0 - 6.2.x
 
 Prior to 6.3 (Nov 2022), HAPI-FHIR used the following versioning convention:
 
 ## Official Release
 
-<MAJOR>.<MINOR>.<PATCH>
+`<MAJOR>.<MINOR>.<PATCH>`
 
 e.g. 6.1.2
 
 ## Snapshot Release
+
+`<MAJOR>.<MINOR>.0-SNAPSHOT` (where `<MAJOR>.<MINOR>` is the version number of the next release.
 
 e.g. 6.1.2-PRE27-SNAPSHOT
