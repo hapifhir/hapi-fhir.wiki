@@ -4,13 +4,13 @@ Starting November 2022 (HAPI-FHIR 6.3) HAPI-FHIR adopted a new version conventio
 
 ## Official Release
 
-<MAJOR>.<MINOR>.<PATCH> where MINOR is an even number.
+`<MAJOR>.<MINOR>.<PATCH>` where MINOR is an even number.
 
 E.g. 6.4.12
 
 ## Snapshot Release
 
-<MAJOR>.<MINOR>.<PATCH>-SNAPSHOT where MINOR is an odd number.
+`<MAJOR>.<MINOR>.<PATCH>-SNAPSHOT` where MINOR is an odd number.
 
 e.g. 6.3.27-SNAPSHOT
 
