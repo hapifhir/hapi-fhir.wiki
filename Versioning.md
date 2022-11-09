@@ -18,7 +18,7 @@ e.g. 6.3.27-SNAPSHOT
 
 # Versioning System 1.0.0 - 6.2.x
 
-Prior to 6.3 (Nov 2022), HAPI-FHIR used the following versioning numbering system:
+Prior to 6.3 (Nov 2022), HAPI-FHIR used the following version numbering system:
 
 ## Official Release
 
