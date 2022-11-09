@@ -28,6 +28,6 @@ e.g. 6.1.2
 
 ## Snapshot Release
 
-`<MAJOR>.<MINOR>.0-SNAPSHOT` (where `<MAJOR>.<MINOR>` is the version number of the next release.
+`<MAJOR>.<MINOR>.0-PRE<PATCH>-SNAPSHOT` (where `<MAJOR>.<MINOR>` is the version number of the next release.
 
 e.g. 6.1.0-PRE27-SNAPSHOT
