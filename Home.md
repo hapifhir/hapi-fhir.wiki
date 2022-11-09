@@ -1,6 +1,7 @@
 Welcome to the hapi-fhir wiki!
 
 * [Getting Help](Getting-Help)
+* [HAPI-FHIR Version Numbering](Version-Numbering)
 * [Release Process](Release-Process)
 * [Contributing](Contributing)
 * [Website Style Guide](Website-Style-Guide)
