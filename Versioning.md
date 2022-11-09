@@ -30,4 +30,4 @@ e.g. 6.1.2
 
 `<MAJOR>.<MINOR>.0-SNAPSHOT` (where `<MAJOR>.<MINOR>` is the version number of the next release.
 
-e.g. 6.1.2-PRE27-SNAPSHOT
+e.g. 6.1.0-PRE27-SNAPSHOT
