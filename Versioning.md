@@ -2,7 +2,7 @@ HAPI-FHIR uses [Semantic Versioning](https://semver.org/).
 
 # Versioning System 6.3.x+
 
-Starting November 2022 (HAPI-FHIR 6.3) HAPI-FHIR adopted a new version numbering.
+Starting November 2022 (HAPI-FHIR 6.3) HAPI-FHIR adopted a new version numbering system.
 
 ## Official Release
 
@@ -18,7 +18,7 @@ e.g. 6.3.27-SNAPSHOT
 
 # Versioning System 1.0.0 - 6.2.x
 
-Prior to 6.3 (Nov 2022), HAPI-FHIR used the following versioning numbering:
+Prior to 6.3 (Nov 2022), HAPI-FHIR used the following versioning numbering system:
 
 ## Official Release
 
