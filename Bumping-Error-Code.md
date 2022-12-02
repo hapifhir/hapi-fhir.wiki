@@ -14,6 +14,7 @@
 | merged | 2200-2206 | JA | Path-Check-cache-service-loaders |
 | pending | 2207 | Karneet Kaur | 4281-bundle-does-not-throw-an-error-when-multiple-matches-are-found-for-a-conditional-url |
 | pending | 2208 | Ken Stevens | km-20220825-resource-persistence-interface |
+| pending | 2209-2210 | ND | nd-mongo-combo-unique |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
