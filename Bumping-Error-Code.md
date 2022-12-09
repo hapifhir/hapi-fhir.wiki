@@ -20,6 +20,7 @@
 | pending | 2218 | Juan | issue-4156-one-source-record-can-be-matched-with-two-golden-record-creating-two-match-links |
 | merged | 2219 | Steven Li | 4312-add-support-for-member-identifier-parameter-return-from-$member-match-operation |
 | pending | 2220 | LS | 4309-breaking-up-package-installer-svc |
+| pending | 2221 | Cherry | 4351-member-match-operation-returns-success-for-non-existing-ids |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
