@@ -22,6 +22,7 @@
 | pending | 2220 | LS | 4309-breaking-up-package-installer-svc |
 | pending | 2221 | Cherry | 4351-member-match-operation-returns-success-for-non-existing-ids |
 | merged | 2222 | Steven Li | 4360-bulk-export-questionnaireresponses-should-get-picked-when-author-is-not-empty |
+| pending | 2223 | James Agnew | ja_20220926_sharded_db |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
