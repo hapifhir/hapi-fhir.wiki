@@ -17,13 +17,14 @@
 | pending | 2209-2212 | ND | nd-mongo-combo-unique |
 | pending | 2213-2214 | David Otasek | do-bump-core-version-5-6-84 |
 | pending | 2215-2217 | LS | 4309-breaking-up-package-installer-svc |
-| pending | 2218 | Juan | issue-4156-one-source-record-can-be-matched-with-two-golden-record-creating-two-match-links |
+| merged | 2218 | Juan | issue-4156-one-source-record-can-be-matched-with-two-golden-record-creating-two-match-links |
 | merged | 2219 | Steven Li | 4312-add-support-for-member-identifier-parameter-return-from-$member-match-operation |
 | pending | 2220 | LS | 4309-breaking-up-package-installer-svc |
 | pending | 2221 | Cherry | 4351-member-match-operation-returns-success-for-non-existing-ids |
 | merged | 2222 | Steven Li | 4360-bulk-export-questionnaireresponses-should-get-picked-when-author-is-not-empty |
 | pending | 2223 | James Agnew | ja_20220926_sharded_db |
 | pending | 2224-2225 | Jonathan Percival | clinical_reasoning_module_j |
+| pending | 2226 | Juan | jv-hl7v2-refactor-sprint-1 |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
