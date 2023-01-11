@@ -25,6 +25,7 @@
 | pending | 2223 | James Agnew | ja_20220926_sharded_db |
 | pending | 2224-2225 | Jonathan Percival | clinical_reasoning_module_j |
 | pending | 2226 | Juan | jv-hl7v2-refactor-sprint-1 |
+| pending | 2227 | Cherry Xia | 4427-export-poll-status-post-request-failed-with-null-pointer-exception |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
