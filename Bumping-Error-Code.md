@@ -27,7 +27,7 @@
 | pending | 2226 | Juan | jv-hl7v2-refactor-sprint-1 |
 | pending | 2227 | Cherry Xia | 4427-export-poll-status-post-request-failed-with-null-pointer-exception |
 | pending | 2228-2229 | Michael Buckley | mb-phi-logging |
-| pending | 2230 | Michael Lawley | ml_20230106_enforce_operation_parameter_cardinalities |
+| pending | 2230-2231 | Michael Lawley | ml_20230106_enforce_operation_parameter_cardinalities |
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
 ## Process
