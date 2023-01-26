@@ -29,7 +29,7 @@
 | pending | 2228-2229 | Michael Buckley | mb-phi-logging |
 | pending | 2230-2231 | Michael Lawley | ml_20230106_enforce_operation_parameter_cardinalities |
 | pending | 2232 | Leif Stawnyczy | 4309-breaking-up-package-installer-svc |
-| pending | 2233 | Juan | issue-4426-add-sorting-to-mdm-queries |
+| merged | 2233 | Juan | issue-4426-add-sorting-to-mdm-queries |
 | pending | 2234-2259 | Mark Iantorno |  |
 | pending | 2260-2264 | James Agnew |  |
 
