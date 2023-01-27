@@ -32,6 +32,7 @@
 | merged | 2233 | Juan | issue-4426-add-sorting-to-mdm-queries |
 | pending | 2234-2259 | Mark Iantorno |  |
 | pending | 2260-2264 | James Agnew |  |
+| pending | 2265-2266 | Mark Iantorno |  |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
