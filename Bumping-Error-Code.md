@@ -30,9 +30,9 @@
 | pending | 2230-2231 | Michael Lawley | ml_20230106_enforce_operation_parameter_cardinalities |
 | pending | 2232 | Leif Stawnyczy | 4309-breaking-up-package-installer-svc |
 | merged | 2233 | Juan | issue-4426-add-sorting-to-mdm-queries |
-| pending | 2234-2259 | Mark Iantorno |  |
+| pending | 2234-2259 | Mark Iantorno | [checkstyle_cleanup](https://github.com/hapifhir/hapi-fhir/tree/checkstyle_cleanup) |
 | pending | 2260-2264 | James Agnew |  |
-| pending | 2265-2266 | Mark Iantorno |  |
+| pending | 2265-2266 | Mark Iantorno | [checkstyle_cleanup](https://github.com/hapifhir/hapi-fhir/tree/checkstyle_cleanup) |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
