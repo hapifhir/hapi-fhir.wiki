@@ -33,7 +33,7 @@
 | pending | 2234-2259 | Mark Iantorno | [checkstyle_cleanup](https://github.com/hapifhir/hapi-fhir/tree/checkstyle_cleanup) |
 | pending | 2260-2264 | James Agnew |  |
 | pending | 2265-2266 | Mark Iantorno | [checkstyle_cleanup](https://github.com/hapifhir/hapi-fhir/tree/checkstyle_cleanup) |
-| pending | 2267      | Luke deGruchy | ld-20230130-subscription-cross-partition-custom-interceptor-put-update-error-hapi-2010 |
+| pending | 2267      | Luke deGruchy | [ld-20230130-subscription-cross-partition-custom-interceptor-put-update-error-hapi-2010](https://github.com/hapifhir/hapi-fhir/pull/4484) |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
