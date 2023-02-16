@@ -38,7 +38,7 @@
 | pending | 2271      | Luke deGruchy | [ld-20230201-bulk-export-scheduled-delete-completely-non-functional](https://github.com/hapifhir/hapi-fhir/pull/4492) |
 | pending | 2272 | Leif | 4441-rel_6_4-bad-references-creation-bug |
 | pending | 2274 | tadgh | 4415-prevent-column-names-beginning-with-an-underscore |
-| pending | 2275 | Jonthan Percival | feature/cr-caregaps-integration |
+| pending | 2275-2280 | Jonthan Percival | feature/cr-caregaps-integration |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
