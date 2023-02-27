@@ -39,6 +39,7 @@
 | pending | 2272 | Leif | 4441-rel_6_4-bad-references-creation-bug |
 | pending | 2274 | tadgh | 4415-prevent-column-names-beginning-with-an-underscore |
 | pending | 2275-2278 | Jonathan Percival | feature/cr-caregaps-integration |
+| pending | 2279 | Sam Gunter | 3231-conditional-updates-r4-spec |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
