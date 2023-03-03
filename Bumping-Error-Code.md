@@ -41,7 +41,9 @@
 | pending | 2275-2278 | Jonathan Percival | feature/cr-caregaps-integration |
 | pending | 2279 | Sam Gunter | 3231-conditional-updates-r4-spec |
 | pending | 2280 | Gary Graham | rel_6_4 |
-| pending | 2281 | Nathan Doef | nd-20230228-postgres-migration-failure 
+| pending | 2281 | Nathan Doef | nd-20230228-postgres-migration-failure |
+| pending | 2282 | Steven Li | 4618-refactor-searchparamwithinlinereferencesextractor-to-create-a-interface-and-a-base-class |
+
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
 ## Process
