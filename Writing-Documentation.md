@@ -201,3 +201,11 @@ The following source shows an example:
 ```
 {{END-EXAMPLE-TABLE}}
 </pre>
+
+# Icons
+
+The HAPI FHIR documentation website is built with stylesheets for [fontawesome](https://fontawesome.com/icons) included. If you need to use an icon or emoji in the documentation (such as a checkbox) look up the corresponding class from the fontawesome website and include it inline in the markdown like so:
+
+```markdown
+Some text here <i class="fas fa-angle-double-right"></i> and then more text.
+```
