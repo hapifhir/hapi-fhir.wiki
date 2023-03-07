@@ -43,6 +43,7 @@
 | pending | 2280 | Gary Graham | rel_6_4 |
 | pending | 2281 | Nathan Doef | nd-20230228-postgres-migration-failure |
 | pending | 2282 | Steven Li | 4618-refactor-searchparamwithinlinereferencesextractor-to-create-a-interface-and-a-base-class |
+| pending | 2283-2290 | James | ja_20230221_uplift_refchains |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
