@@ -45,6 +45,7 @@
 | pending | 2282 | Steven Li | 4618-refactor-searchparamwithinlinereferencesextractor-to-create-a-interface-and-a-base-class |
 | pending | 2283-2290 | James | ja_20230221_uplift_refchains |
 | pending | 2291-2299 | Luke | 4289-mdm-link-history-rest-jpa |
+| pending | 2300 | Etienne Poirier | 4504-resource-submitted-pipeline-is-lost-when-pipeline-encounters-an-issue |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
