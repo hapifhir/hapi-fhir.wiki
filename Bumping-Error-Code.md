@@ -48,6 +48,7 @@
 | pending | 2300 | Etienne Poirier | 4504-resource-submitted-pipeline-is-lost-when-pipeline-encounters-an-issue |
 | pending | 2301 | Chalma Maadaadi | feature/cr-caregaps-integration |
 | pending | 2302 | Justin McKelvy | bug-cql-engine-paging |
+| pending | 2303 | Etienne Poirier | 4504-resource-submitted-pipeline-is-lost-when-pipeline-encounters-an-issue |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
