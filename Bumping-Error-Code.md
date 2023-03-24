@@ -41,7 +41,7 @@
 | pending | 2275-2278 | Jonathan Percival | feature/cr-caregaps-integration |
 | pending | 2279 | Sam Gunter | 3231-conditional-updates-r4-spec |
 | pending | 2280 | Gary Graham | rel_6_4 |
-| pending | 2281 | Nathan Doef | nd-20230228-postgres-migration-failure |
+| merged | 2281 | Nathan Doef | nd-20230228-postgres-migration-failure |
 | pending | 2282 | Steven Li | 4618-refactor-searchparamwithinlinereferencesextractor-to-create-a-interface-and-a-base-class |
 | pending | 2283-2290 | James | ja_20230221_uplift_refchains |
 | pending | 2291-2299 | Luke | 4289-mdm-link-history-rest-jpa |
@@ -50,6 +50,7 @@
 | pending | 2302 | Justin McKelvy | bug-cql-engine-paging |
 | pending | 2303 | Etienne Poirier | 4504-resource-submitted-pipeline-is-lost-when-pipeline-encounters-an-issue |
 | pending | 2304 | Ian Marshall | 4610-enable-partitioning-in-bulk-export |
+| pending | 2305 | Nathan Doef | nd-20230322-nonexistant-sp |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
