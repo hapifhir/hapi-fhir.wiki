@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending | 2306 | James Agnew | ja_20230325_location_near_sort |
+| pending | 2306-2307 | James Agnew | ja_20230325_location_near_sort |
 | pending | 2305 | Nathan Doef | nd-20230322-nonexistant-sp |
 | pending | 2304 | Ian Marshall | 4610-enable-partitioning-in-bulk-export |
 | pending | 2303 | Etienne Poirier | 4504-resource-submitted-pipeline-is-lost-when-pipeline-encounters-an-issue |
