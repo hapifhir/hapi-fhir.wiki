@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending | 2311-2313 | Brenin Rhodes | feature-repository-api |
+| pending | 2311-2314 | Brenin Rhodes | feature-repository-api |
 | pending | 2310 | Steven Li | 4693-enable-partitioning-in-bulk-import |
 | pending | 2306-2309 | James Agnew | ja_20230325_location_near_sort |
 | pending | 2305 | Nathan Doef | nd-20230322-nonexistant-sp |
