@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2310 | Steven Li | 4693-enable-partitioning-in-bulk-import |
 | pending | 2306-2309 | James Agnew | ja_20230325_location_near_sort |
 | pending | 2305 | Nathan Doef | nd-20230322-nonexistant-sp |
 | pending | 2304 | Ian Marshall | 4610-enable-partitioning-in-bulk-export |
