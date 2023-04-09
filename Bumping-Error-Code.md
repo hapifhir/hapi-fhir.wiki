@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2322 | Ken | ks-20230407-r4b-subs |
 | pending | 2316-2321 | Brenin Rhodes | br-add-cr-operations |
 | merged | 2311-2315 | Brenin Rhodes | feature-repository-api |
 | merged | 2310 | Steven Li | 4693-enable-partitioning-in-bulk-import |
