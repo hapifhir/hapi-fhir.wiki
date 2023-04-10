@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2331-2332 | Ken | ks-20230407-r4b-subs |
 | pending | 2328-2330 | James | ja_20230409_bump_core |
 | pending | 2322-2327 | Ken | ks-20230407-r4b-subs |
 | pending | 2316-2321 | Brenin Rhodes | br-add-cr-operations |
