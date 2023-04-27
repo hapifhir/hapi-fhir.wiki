@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2341 | tadgh | bulk-export-identifier-param-master |
 | pending | 2336-2340 | Ken | ks-20230414-subtopic |
 | pending | 2334-2335 | Etienne Poirier | 4504-a-resource-submitted-to-the-subscription... |
 | pending | 2333-2333 | James | ja_20230409_bump_core |
