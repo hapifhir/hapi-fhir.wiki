@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2344 | ken | ks-20230504-pointcut-exceptions |
 | pending | 2342-2343 | tadgh | fix-tag-work-on-master |
 | pending | 2341 | tadgh | bulk-export-identifier-param-master |
 | pending | 2336-2340 | Ken | ks-20230414-subtopic |
