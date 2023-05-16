@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2346 | Leif Stawnyczy | 4891-bulk-export-do-not-recurse-unasked-for-resources |
 | pending | 2345 | Juan | 4607-binary-access-write-doesnt-trigger-storage-binary-assign-blob-id-prefix-pointcut |
 | pending | 2344 | ken | ks-20230504-pointcut-exceptions |
 | pending | 2342-2343 | tadgh | fix-tag-work-on-master |
@@ -20,7 +21,6 @@
 | pending | 2305 | Nathan Doef | nd-20230322-nonexistant-sp |
 | pending | 2304 | Ian Marshall | 4610-enable-partitioning-in-bulk-export |
 | pending | 2303 | Etienne Poirier | 4504-resource-submitted-pipeline-is-lost-when-pipeline-encounters-an-issue |
-| pending | 2304 | Leif Stawnyczy | 4891-bulk-export-do-not-recurse-unasked-for-resources |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
