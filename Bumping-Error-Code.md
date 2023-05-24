@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2349 | james | ja_20230505_ |
 | pending | 2348 | ken | ks-20230517-sub-dispatch |
 | pending | 2347 | Volodymyr Korzh | 4888-draft-composite-searchparameter-creation-drops-component-definition-property |
 | pending | 2346 | Leif Stawnyczy | 4891-bulk-export-do-not-recurse-unasked-for-resources |
