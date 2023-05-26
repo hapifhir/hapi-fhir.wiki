@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2350 | David Otasek | do-20230526-core-bump-6-0-8 |
 | pending | 2349 | james | ja_20230505_ |
 | pending | 2348 | ken | ks-20230517-sub-dispatch |
 | pending | 2347 | Volodymyr Korzh | 4888-draft-composite-searchparameter-creation-drops-component-definition-property |
