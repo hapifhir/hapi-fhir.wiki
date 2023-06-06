@@ -3,13 +3,14 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2353-2360 | juan | 2351-smile-3012-fresenius-add-fhir-gateway-cache-pagination-support |
 | pending | 2352 | Volodymyr Korzh | 4957-validate-code-on-remote-terminology-service-returns-nullpointerexception |
 | pending | 2350-2351 | David Otasek | do-20230526-core-bump-6-0-8 |
 | pending | 2349 | james | ja_20230505_ |
 | pending | 2348 | ken | ks-20230517-sub-dispatch |
 | pending | 2347 | Volodymyr Korzh | 4888-draft-composite-searchparameter-creation-drops-component-definition-property |
 | pending | 2346 | Leif Stawnyczy | 4891-bulk-export-do-not-recurse-unasked-for-resources |
-| pending | 2345 | Juan | 4607-binary-access-write-doesnt-trigger-storage-binary-assign-blob-id-prefix-pointcut |
+| merged | 2345 | Juan | 4607-binary-access-write-doesnt-trigger-storage-binary-assign-blob-id-prefix-pointcut |
 | pending | 2344 | ken | ks-20230504-pointcut-exceptions |
 | pending | 2342-2343 | tadgh | fix-tag-work-on-master |
 | pending | 2341 | tadgh | bulk-export-identifier-param-master |
