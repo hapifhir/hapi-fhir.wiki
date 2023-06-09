@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2361 | Volodymyr Korzh | 4971-error-when-expanding-task-code-valueset-resource |
 | pending | 2353-2360 | juan | 2351-smile-3012-fresenius-add-fhir-gateway-cache-pagination-support |
 | merged | 2352 | Volodymyr Korzh | 4957-validate-code-on-remote-terminology-service-returns-nullpointerexception |
 | pending | 2350-2351 | David Otasek | do-20230526-core-bump-6-0-8 |
