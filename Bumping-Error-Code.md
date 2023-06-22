@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending | 2366 | Lalith | 5011-partitioning-can-create-more-than-one-partition-with-same-id |
+| merged | 2366 | Lalith | 5011-partitioning-can-create-more-than-one-partition-with-same-id |
 | pending | 2363-2365 | James | ja_20230617_encode_non_resource |
 | pending | 2362 | Justin Dar | 4968-MDM-throws-nonsensical-error-when-updating-resources-after-mdm-clear |
 | pending | 2353-2360 | juan | 2351-smile-3012-fresenius-add-fhir-gateway-cache-pagination-support |
