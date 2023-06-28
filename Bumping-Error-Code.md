@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2368 | juan | issue-5004-make-bundleutil-also-accept-name-prev-for-previous-links |
 | merged | 2367 | tadgh | 5030- |
 | merged | 2366 | Lalith | 5011-partitioning-can-create-more-than-one-partition-with-same-id |
 | pending | 2363-2365 | James | ja_20230617_encode_non_resource |
