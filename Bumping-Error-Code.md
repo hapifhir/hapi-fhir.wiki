@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending | 2370 | dotasek | do-20230626-core-6-0-16 |
+| pending | 2370-2371 | dotasek | do-20230626-core-6-0-16 |
 | pending | 2369 | james | ja_20230628_bulk_export_security |
 | pending | 2368 | juan | issue-5004-make-bundleutil-also-accept-name-prev-for-previous-links |
 | merged | 2367 | tadgh | 5030- |
