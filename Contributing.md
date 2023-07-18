@@ -37,7 +37,7 @@ If your code is not formatted by the time it hits the pipeline, the new github a
 
 The project also uses an [`.editorconfig`](https://editorconfig.org/) file to avoid ever worrying about tabs vs. spaces issues. There are plugins for most IDEs (and IntelliJ has built in support) for this format, so it is highly recommended to use it.
 
-Test naming:
+# Test naming
 
 * Test classes end with `Test` (e.g. SubscriptionCanonicalizerTest) or `IT` (e.g. Batch2CoordinatorIT)
 * Test classes named `*Test` should be safe to run in parallel.
