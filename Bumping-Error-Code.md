@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2415 | Tyner Guo | 5112-unable-to-expunge-deleted-codesystem-until-several-minutes-later |
 | pending | 2394-2414 | james | ja_20230607_fql |
 | pending | 2372-2393 | ken | cds-hooks |
 | pending | 2370-2371 | dotasek | do-20230626-core-6-0-16 |
