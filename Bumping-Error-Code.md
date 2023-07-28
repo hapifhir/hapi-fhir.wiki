@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2422-2423 | Luke | ld-20230728-delete-expunge-over-10k-resources-deletes-only-10k |
 | pending | 2421 | Ken Stevens | mdm loader |
 | pending | 2420 | Steve Corbett | sc-20230724-urlbased-tenant-strategy-change |
 | pending | 2417-2419 | Volodymyr Korzh | 5094-_source-search-parameter-needs-to-support-modifiers |
@@ -42,7 +43,6 @@
 | pending | 2304 | Ian Marshall | 4610-enable-partitioning-in-bulk-export |
 | pending | 2303 | Etienne Poirier | 4504-resource-submitted-pipeline-is-lost-when-pipeline-encounters-an-issue |
 | merged | 2306 | Luke | ld-20230530-mdm-bundle-identifier-matching-rule-mdm-clear-null-source-resource |
-| pending | 2308-2309 | Luke | ld-20230728-delete-expunge-over-10k-resources-deletes-only-10k |
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
