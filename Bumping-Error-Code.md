@@ -4,7 +4,7 @@
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
 | pending | 2424 | Leif | 5141-all-updated-resources-to-link-to-existing-resources |
-| pending | 2422-2423 | Luke | ld-20230728-delete-expunge-over-10k-resources-deletes-only-10k |
+| pending | 2422-2423, 2425 | Luke | ld-20230728-delete-expunge-over-10k-resources-deletes-only-10k |
 | pending | 2421 | Ken Stevens | mdm loader |
 | pending | 2420 | Steve Corbett | sc-20230724-urlbased-tenant-strategy-change |
 | pending | 2417-2419 | Volodymyr Korzh | 5094-_source-search-parameter-needs-to-support-modifiers |
