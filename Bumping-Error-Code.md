@@ -7,7 +7,7 @@
 | pending | 2422-2423, 2425 | Luke | ld-20230728-delete-expunge-over-10k-resources-deletes-only-10k |
 | pending | 2421 | Ken Stevens | mdm loader |
 | pending | 2420 | Steve Corbett | sc-20230724-urlbased-tenant-strategy-change |
-| pending | 2417-2419 | Volodymyr Korzh | 5094-_source-search-parameter-needs-to-support-modifiers |
+| merged | 2417-2419 | Volodymyr Korzh | 5094-_source-search-parameter-needs-to-support-modifiers |
 | pending | 2416 | james | ja_20230607_fql |
 | pending | 2415 | Tyner Guo | 5112-unable-to-expunge-deleted-codesystem-until-several-minutes-later |
 | pending | 2394-2414 | james | ja_20230607_fql |
