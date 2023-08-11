@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending | 2427, 2428 | Justin Dar | 5037-goldenresource-remains-when-target-resource-deleted |
+| merged| 2427, 2428 | Justin Dar | 5037-goldenresource-remains-when-target-resource-deleted |
 | pending | 2426 | Juan | jm-gateway-route-matcher-consider-operation |
 | pending | 2424 | Leif | 5141-all-updated-resources-to-link-to-existing-resources |
 | pending | 2422-2423, 2425 | Luke | ld-20230728-delete-expunge-over-10k-resources-deletes-only-10k |
@@ -20,7 +20,7 @@
 | merged | 2367 | tadgh | 5030- |
 | merged | 2366 | Lalith | 5011-partitioning-can-create-more-than-one-partition-with-same-id |
 | pending | 2363-2365 | James | ja_20230617_encode_non_resource |
-| pending | 2362 | Justin Dar | 4968-MDM-throws-nonsensical-error-when-updating-resources-after-mdm-clear |
+| merged | 2362 | Justin Dar | 4968-MDM-throws-nonsensical-error-when-updating-resources-after-mdm-clear |
 | pending | 2353-2360 | juan | 2351-smile-3012-fresenius-add-fhir-gateway-cache-pagination-support |
 | merged | 2352 | Volodymyr Korzh | 4957-validate-code-on-remote-terminology-service-returns-nullpointerexception |
 | merged | 2350-2351 | David Otasek | do-20230526-core-bump-6-0-8 |
