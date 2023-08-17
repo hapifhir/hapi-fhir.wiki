@@ -3,7 +3,8 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| merged| 2427, 2428 | Justin Dar | 5037-goldenresource-remains-when-target-resource-deleted |
+| pending | 2429 | James | ja_20230817_improve_hfql_error_msgs | 
+| merged| 2427-2428 | Justin Dar | 5037-goldenresource-remains-when-target-resource-deleted |
 | pending | 2426 | Juan | jm-gateway-route-matcher-consider-operation |
 | pending | 2424 | Leif | 5141-all-updated-resources-to-link-to-existing-resources |
 | pending | 2422-2423, 2425 | Luke | ld-20230728-delete-expunge-over-10k-resources-deletes-only-10k |
