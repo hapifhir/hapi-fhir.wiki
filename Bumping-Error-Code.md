@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2432 | James | ja_20230911_lanugage_sp |
 | merged | 2431 | Steven | 5246-bulk-export-merge-steps | 
 | pending | 2430 | dotasek | do-20230821-core-bump-6-0-25 | 
 | pending | 2429 | James | ja_20230817_improve_hfql_error_msgs | 
