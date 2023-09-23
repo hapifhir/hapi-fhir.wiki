@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending | 2434 | Brenin Rhodes | br-20230720-add-cds-on-fhir |
+| pending | 2434-2440 | Brenin Rhodes | br-20230720-add-cds-on-fhir |
 | pending | 2432-2433 | James | ja_20230911_lanugage_sp |
 | merged | 2431 | Steven | 5246-bulk-export-merge-steps | 
 | pending | 2430 | dotasek | do-20230821-core-bump-6-0-25 | 
