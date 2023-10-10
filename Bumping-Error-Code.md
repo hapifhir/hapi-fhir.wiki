@@ -6,7 +6,7 @@
 | merged | 2434-2440 | Brenin Rhodes | br-20230720-add-cds-on-fhir |
 | pending | 2432-2433 | James | ja_20230911_lanugage_sp |
 | merged | 2431 | Steven | 5246-bulk-export-merge-steps | 
-| pending | 2430 | dotasek | do-20230821-core-bump-6-0-25 | 
+| merged | 2430 | dotasek | do-20230821-core-bump-6-0-25 | 
 | pending | 2429 | James | ja_20230817_improve_hfql_error_msgs | 
 | merged| 2427-2428 | Justin Dar | 5037-goldenresource-remains-when-target-resource-deleted |
 | pending | 2426 | Juan | jm-gateway-route-matcher-consider-operation |
