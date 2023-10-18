@@ -3,13 +3,14 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2441-2442 | Juan | 4706-hybrid-provider-endpoint-available-as-camel-endpoint |
 | merged | 2434-2440 | Brenin Rhodes | br-20230720-add-cds-on-fhir |
 | pending | 2432-2433 | James | ja_20230911_lanugage_sp |
 | merged | 2431 | Steven | 5246-bulk-export-merge-steps | 
 | merged | 2430 | dotasek | do-20230821-core-bump-6-0-25 | 
 | pending | 2429 | James | ja_20230817_improve_hfql_error_msgs | 
 | merged| 2427-2428 | Justin Dar | 5037-goldenresource-remains-when-target-resource-deleted |
-| pending | 2426 | Juan | jm-gateway-route-matcher-consider-operation |
+| merged | 2426 | Juan | jm-gateway-route-matcher-consider-operation |
 | pending | 2424 | Leif | 5141-all-updated-resources-to-link-to-existing-resources |
 | pending | 2422-2423, 2425 | Luke | ld-20230728-delete-expunge-over-10k-resources-deletes-only-10k |
 | pending | 2421 | Ken Stevens | mdm loader |
@@ -21,12 +22,12 @@
 | pending | 2372-2393 | ken | cds-hooks |
 | merged | 2370-2371 | dotasek | do-20230626-core-6-0-16 |
 | pending | 2369 | james | ja_20230628_bulk_export_security |
-| pending | 2368 | juan | issue-5004-make-bundleutil-also-accept-name-prev-for-previous-links |
+| merged | 2368 | juan | issue-5004-make-bundleutil-also-accept-name-prev-for-previous-links |
 | merged | 2367 | tadgh | 5030- |
 | merged | 2366 | Lalith | 5011-partitioning-can-create-more-than-one-partition-with-same-id |
 | pending | 2363-2365 | James | ja_20230617_encode_non_resource |
 | merged | 2362 | Justin Dar | 4968-MDM-throws-nonsensical-error-when-updating-resources-after-mdm-clear |
-| pending | 2353-2360 | juan | 2351-smile-3012-fresenius-add-fhir-gateway-cache-pagination-support |
+| merged | 2353-2360 | juan | 2351-smile-3012-fresenius-add-fhir-gateway-cache-pagination-support |
 | merged | 2352 | Volodymyr Korzh | 4957-validate-code-on-remote-terminology-service-returns-nullpointerexception |
 | merged | 2350-2351 | David Otasek | do-20230526-core-bump-6-0-8 |
 | pending | 2349 | james | ja_20230505_ |
