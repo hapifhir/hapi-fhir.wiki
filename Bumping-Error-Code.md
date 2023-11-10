@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2444 | Taha | issue-5442-fetch-ignores-canonical-urls |
 | pending | 2443 | Michael | 5395-search-cleaner-faster |
 | pending | 2441-2442 | Juan | 4706-hybrid-provider-endpoint-available-as-camel-endpoint |
 | merged | 2434-2440 | Brenin Rhodes | br-20230720-add-cds-on-fhir |
