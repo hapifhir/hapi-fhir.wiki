@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending | 2448-2449 | Luke | ld-20231204-sql-column-optional-lowercase |
+| merged | 2448-2449 | Luke | ld-20231204-sql-column-optional-lowercase |
 | merged | 2447 | Luke | ld-20231123-base-client-client-response-pointcut-mutate-response |
 | pending | 2445-2446 | Dušan | feature_5462 |
 | pending | 2444 | Taha | issue-5442-fetch-ignores-canonical-urls |
