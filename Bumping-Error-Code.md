@@ -4,7 +4,7 @@
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
 | pending | 2456-2473 | dotasek | do-20231213-core-bump-6-2-6 | do-20231213-core-bump-6-2-6 |
-| pending | 2455 | Luke | ld-20231213-postgres-collation-utf8-migration-detect-add-index |
+| pending | 2455,2474 | Luke | ld-20231213-postgres-collation-utf8-migration-detect-add-index |
 | pending | 2450-2454 | Martha | mm-20231129-remote-terminology-lookup-code-system-designation-language-null |
 | merged | 2448-2449 | Luke | ld-20231204-sql-column-optional-lowercase |
 | merged | 2447 | Luke | ld-20231123-base-client-client-response-pointcut-mutate-response |
