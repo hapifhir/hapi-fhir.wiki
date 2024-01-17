@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2480-2482 | Martha | mm-20240117-support-basic-mimetypes-codesystem |
 | pending | 2478-2479 | Juan | jm-hibernate-sql-log-filter |
 | merged | 2475-2477 | Juan | jm-disallow-resource-updates-cross-patient-compartment |
 | pending | 2456-2473 | dotasek | do-20231213-core-bump-6-2-6 | do-20231213-core-bump-6-2-6 |
