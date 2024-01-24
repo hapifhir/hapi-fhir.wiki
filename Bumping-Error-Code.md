@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2483-2485 | Juan | 5410-create-smile-processor-to-read-write-a-message-from-to-a-smile-managed-topic |
 | pending | 2480-2482 | Martha | mm-20240117-support-basic-mimetypes-codesystem |
 | pending | 2478-2479 | Juan | jm-hibernate-sql-log-filter |
 | merged | 2475-2477 | Juan | jm-disallow-resource-updates-cross-patient-compartment |
