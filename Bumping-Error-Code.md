@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2487 | Gary | https://github.com/hapifhir/hapi-fhir/pull/5655 | 
 | pending | 2486 | Juan | 5632-bulk-export-response-must-have-required-fields-when-no-resources-matched | 
 | pending | 2483-2485 | Juan | 5410-create-smile-processor-to-read-write-a-message-from-to-a-smile-managed-topic |
 | pending | 2480-2482 | Martha | mm-20240117-support-basic-mimetypes-codesystem |
