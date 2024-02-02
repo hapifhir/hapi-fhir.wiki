@@ -3,13 +3,14 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2488-2493 | dotasek | do-20240202-core-bump-6-2-16
 | pending | 2487 | Gary | https://github.com/hapifhir/hapi-fhir/pull/5655 | 
 | pending | 2486 | Juan | 5632-bulk-export-response-must-have-required-fields-when-no-resources-matched | 
 | pending | 2483-2485 | Juan | 5410-create-smile-processor-to-read-write-a-message-from-to-a-smile-managed-topic |
 | pending | 2480-2482 | Martha | mm-20240117-support-basic-mimetypes-codesystem |
 | pending | 2478-2479 | Juan | jm-hibernate-sql-log-filter |
 | merged | 2475-2477 | Juan | jm-disallow-resource-updates-cross-patient-compartment |
-| pending | 2456-2473 | dotasek | do-20231213-core-bump-6-2-6 | do-20231213-core-bump-6-2-6 |
+| pending | 2456-2473 | dotasek | do-20231213-core-bump-6-2-6 |
 | pending | 2455,2474 | Luke | ld-20231213-postgres-collation-utf8-migration-detect-add-index |
 | merged | 2450-2454 | Martha | mm-20231129-remote-terminology-lookup-code-system-designation-language-null |
 | merged | 2448-2449 | Luke | ld-20231204-sql-column-optional-lowercase |
