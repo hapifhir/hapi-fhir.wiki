@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2494-2495 | james | ja_20240111_ips_allow_external_fetch |
 | pending | 2488-2493 | dotasek | do-20240202-core-bump-6-2-16
 | pending | 2487 | Gary | https://github.com/hapifhir/hapi-fhir/pull/5655 | 
 | pending | 2486 | Juan | 5632-bulk-export-response-must-have-required-fields-when-no-resources-matched | 
