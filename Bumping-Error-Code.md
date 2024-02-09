@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2497 | Tadgh | [ld-20240206-fhir-delete-5-000-resource-lock-spix-limit-res-ids](trifork:feature/chained-location) |
 | pending | 2496 | Luke | ld-20240206-fhir-delete-5-000-resource-lock-spix-limit-res-ids |
 | pending | 2495 | Martha | mm-20240205-non-chained-reference-search-ignores-resource-type-in-reference |
 | pending | 2494 | james | ja_20240111_ips_allow_external_fetch |
