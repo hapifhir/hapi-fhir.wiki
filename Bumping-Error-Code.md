@@ -6,7 +6,7 @@
 | pending | 2498 | Luke | ld-20240209-search-by-identifier-inconsistent-results |
 | pending | 2497 | Tadgh | trifork:feature/chained-location |
 | merged | 2496 | Luke | ld-20240206-fhir-delete-5-000-resource-lock-spix-limit-res-ids |
-| pending | 2495 | Martha | mm-20240205-non-chained-reference-search-ignores-resource-type-in-reference |
+| merged | 2495 | Martha | mm-20240205-non-chained-reference-search-ignores-resource-type-in-reference |
 | pending | 2494 | james | ja_20240111_ips_allow_external_fetch |
 | pending | 2488-2493 | dotasek | do-20240202-core-bump-6-2-16
 | pending | 2487 | Gary | https://github.com/hapifhir/hapi-fhir/pull/5655 | 
