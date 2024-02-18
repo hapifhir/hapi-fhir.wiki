@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2499-2500 | James | ja_20240213_5110_fix_tx |
 | pending | 2498 | Luke | ld-20240209-search-by-identifier-inconsistent-results |
 | pending | 2497 | Tadgh | trifork:feature/chained-location |
 | merged | 2496 | Luke | ld-20240206-fhir-delete-5-000-resource-lock-spix-limit-res-ids |
