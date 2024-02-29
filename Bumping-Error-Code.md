@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2505-2506 | Juan | 5410-create-smile-processor-to-read-write-a-message-from-to-a-smile-managed-topic |
 | pending | 2504 | Nathan Doef | nd-2024-02-02-posting-transaction-bundles-with-collection-bundles |
 | pending | 2501-2503 | Juan | 5410-create-smile-processor-to-read-write-a-message-from-to-a-smile-managed-topic |
 | pending | 2499-2500 | James | ja_20240213_5110_fix_tx |
