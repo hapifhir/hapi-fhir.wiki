@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2508-2509 | dotasek | do-20240311-core-bump-6-3-2 |
 | pending | 2507 | Leif | 5745-ready-state-batch2 |
 | pending | 2505-2506 | Juan | 5410-create-smile-processor-to-read-write-a-message-from-to-a-smile-managed-topic |
 | pending | 2504 | Nathan Doef | nd-2024-02-02-posting-transaction-bundles-with-collection-bundles |
