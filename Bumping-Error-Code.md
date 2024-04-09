@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending | 2510-2512 | mmitran | mm-20240408-introduce-container-ord-seach-parameter-and-populate |
+| pending | 2510-2512 | Martha | mm-20240408-introduce-container-ord-seach-parameter-and-populate |
 | pending | 2508-2509 | dotasek | do-20240311-core-bump-6-3-2 |
 | pending | 2507 | Leif | 5745-ready-state-batch2 |
 | pending | 2505-2506 | Juan | 5410-create-smile-processor-to-read-write-a-message-from-to-a-smile-managed-topic |
