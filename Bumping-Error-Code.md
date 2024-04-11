@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending | 2513-2514 | Etienne | postgres-migrate-from-lob-datatype |
+| pending | 2513-2515 | Etienne | postgres-migrate-from-lob-datatype |
 | pending | 2510-2512 | Martha | mm-20240408-introduce-container-ord-seach-parameter-and-populate |
 | pending | 2508-2509 | dotasek | do-20240311-core-bump-6-3-2 |
 | pending | 2507 | Leif | 5745-ready-state-batch2 |
