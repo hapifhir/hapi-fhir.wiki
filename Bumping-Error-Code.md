@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2522 | Volodymyr | 5937-reduce-storage-required-for-indexing-tables |
 | pending | 2521 | Leif | batch2-workchunk-states-hapi |
 | pending | 2513-2520 | Etienne | postgres-migrate-from-lob-datatype |
 | pending | 2510-2512 | Martha | mm-20240408-introduce-container-ord-seach-parameter-and-populate |
