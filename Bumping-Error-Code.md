@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2523,2524 | Volodymyr | ld-20240523-lucene-chain-sort-silently-not-working |
 | pending | 2522 | Volodymyr | 5937-reduce-storage-required-for-indexing-tables |
 | pending | 2521 | Leif | batch2-workchunk-states-hapi |
 | pending | 2513-2520 | Etienne | postgres-migrate-from-lob-datatype |
@@ -13,7 +14,7 @@
 | pending | 2504 | Nathan Doef | nd-2024-02-02-posting-transaction-bundles-with-collection-bundles |
 | pending | 2501-2503 | Juan | 5410-create-smile-processor-to-read-write-a-message-from-to-a-smile-managed-topic |
 | pending | 2499-2500 | James | ja_20240213_5110_fix_tx |
-| pending | 2498 | Luke | ld-20240209-search-by-identifier-inconsistent-results |
+| merged | 2498 | Luke | ld-20240209-search-by-identifier-inconsistent-results |
 | pending | 2497 | Tadgh | trifork:feature/chained-location |
 | merged | 2496 | Luke | ld-20240206-fhir-delete-5-000-resource-lock-spix-limit-res-ids |
 | merged | 2495 | Martha | mm-20240205-non-chained-reference-search-ignores-resource-type-in-reference |
@@ -26,7 +27,7 @@
 | pending | 2478-2479 | Juan | jm-hibernate-sql-log-filter |
 | merged | 2475-2477 | Juan | jm-disallow-resource-updates-cross-patient-compartment |
 | pending | 2456-2473 | dotasek | do-20231213-core-bump-6-2-6 |
-| pending | 2455,2474 | Luke | ld-20231213-postgres-collation-utf8-migration-detect-add-index |
+| merged | 2455,2474 | Luke | ld-20231213-postgres-collation-utf8-migration-detect-add-index |
 | merged | 2450-2454 | Martha | mm-20231129-remote-terminology-lookup-code-system-designation-language-null |
 | merged | 2448-2449 | Luke | ld-20231204-sql-column-optional-lowercase |
 | merged | 2447 | Luke | ld-20231123-base-client-client-response-pointcut-mutate-response |
