@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending | 2523,2524 | Volodymyr | ld-20240523-lucene-chain-sort-silently-not-working |
+| pending | 2523,2524 | Luke | ld-20240523-lucene-chain-sort-silently-not-working |
 | pending | 2522 | Volodymyr | 5937-reduce-storage-required-for-indexing-tables |
 | pending | 2521 | Leif | batch2-workchunk-states-hapi |
 | pending | 2513-2520 | Etienne | postgres-migrate-from-lob-datatype |
