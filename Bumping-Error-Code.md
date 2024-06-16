@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2528 | jamesagnew | ja_20240616_detect_duplicate_codes |
 | pending | 2527 | leif | 5986-deserialization-of-iresourcepersistenceid |
 | pending | 2526 | leif | 5968-value-set-expansion-filtered-by-url |
 | pending | 2525 | Volodymyr | 5937-reduce-storage-required-for-indexing-tables |
