@@ -3,11 +3,12 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2529-2531 | Luke | ld-20240530-search-url-with-partition-id-keep-existing-table |
 | pending | 2528 | jamesagnew | ja_20240616_detect_duplicate_codes |
 | pending | 2527 | leif | 5986-deserialization-of-iresourcepersistenceid |
 | pending | 2526 | leif | 5968-value-set-expansion-filtered-by-url |
 | pending | 2525 | Volodymyr | 5937-reduce-storage-required-for-indexing-tables |
-| pending | 2523,2524 | Luke | ld-20240523-lucene-chain-sort-silently-not-working |
+| merged | 2523,2524 | Luke | ld-20240523-lucene-chain-sort-silently-not-working |
 | pending | 2522 | Volodymyr | 5937-reduce-storage-required-for-indexing-tables |
 | pending | 2521 | Leif | batch2-workchunk-states-hapi |
 | pending | 2513-2520 | Etienne | postgres-migrate-from-lob-datatype |
