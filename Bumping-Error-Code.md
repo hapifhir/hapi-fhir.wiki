@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending | 2529-2531 | Luke | ld-20240530-search-url-with-partition-id-keep-existing-table |
+| pending | 2529-2532 | Luke | ld-20240530-search-url-with-partition-id-keep-existing-table |
 | pending | 2528 | jamesagnew | ja_20240616_detect_duplicate_codes |
 | pending | 2527 | leif | 5986-deserialization-of-iresourcepersistenceid |
 | pending | 2526 | leif | 5968-value-set-expansion-filtered-by-url |
