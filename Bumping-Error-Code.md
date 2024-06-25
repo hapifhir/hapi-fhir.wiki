@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2535 | tadgh | https://github.com/hapifhir/hapi-fhir/issues/6046 |
 | pending | 2534 | jkiddo | https://github.com/hapifhir/hapi-fhir/pull/5975 |
 | pending | 2529-2533 | Luke | ld-20240530-search-url-with-partition-id-keep-existing-table |
 | pending | 2528 | jamesagnew | ja_20240616_detect_duplicate_codes |
