@@ -4,7 +4,7 @@
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
 | pending | 2539-2540 | james | ja_20240604_allow_disable_param |
-| pending | 2536-2538 | ad1306 | 6023-cds-hooks-allow-arbitrary-strings-for-extensions |
+| merged | 2536-2538 | ad1306 | 6023-cds-hooks-allow-arbitrary-strings-for-extensions |
 | pending | 2535 | tadgh | https://github.com/hapifhir/hapi-fhir/issues/6046 |
 | pending | 2534 | jkiddo | https://github.com/hapifhir/hapi-fhir/pull/5975 |
 | pending | 2529-2533 | Luke | ld-20240530-search-url-with-partition-id-keep-existing-table |
