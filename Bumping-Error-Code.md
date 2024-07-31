@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending | 2542 | jp | feature-6140-common-api |
+| merged | 2542 | jp | feature-6140-common-api |
 | pending | 2539-2541 | james | ja_20240604_allow_disable_param |
 | merged | 2536-2538 | ad1306 | 6023-cds-hooks-allow-arbitrary-strings-for-extensions |
 | pending | 2535 | tadgh | https://github.com/hapifhir/hapi-fhir/issues/6046 |
