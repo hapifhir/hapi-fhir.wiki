@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending | 2543 | kevindougan | 6173-log-unhandled-exceptions |
+| pending | 2543-2544 | kevindougan | 6173-log-unhandled-exceptions |
 | merged | 2542 | jp | feature-6140-common-api |
 | pending | 2539-2541 | james | ja_20240604_allow_disable_param |
 | merged | 2536-2538 | ad1306 | 6023-cds-hooks-allow-arbitrary-strings-for-extensions |
