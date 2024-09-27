@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2552,2553 | leif | 6285-value-set-expansion-issues |
 | merged | 2548-2551 | ad1306 | 6513-cds-hooks-returns-400-when-extension-passed-in-the-request |
 | pending | 2547 | Ibrahim | fix-xa-suspend-errors |
 | pending | 2545-2546 | etienne poirier | 6203-subscriptionvalidatinginterceptor-allows-invalid-url-for-rest-hook-endpoint |
