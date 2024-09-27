@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| PENDING | 2554-2558 | Luke | 6560-evaluate-measure-timezone | ld-20240919-evaluate-measure-timezone |
+| pending | 2554-2558 | Luke | 6560-evaluate-measure-timezone | ld-20240919-evaluate-measure-timezone |
 | pending | 2552,2553 | leif | 6285-value-set-expansion-issues |
 | merged | 2548-2551 | ad1306 | 6513-cds-hooks-returns-400-when-extension-passed-in-the-request |
 | pending | 2547 | Ibrahim | fix-xa-suspend-errors |
