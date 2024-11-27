@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending | 2575-2590 | Ken | introduce-apache-httpclient5 |
+| pending | 2575-2581 | Ibrahim | introduce-apache-httpclient5 |
 | pending | 2574 | Ken | 6837-mdm-rules-mode |
 | pending | 2568-2573 | James | ja_20240718_pk_schema_selector |
 | pending | 2567 | Justin Dar | jd-20241030-fix-fulltext-searches-with-accurate-total-2 |
