@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending | 2591-2592 | James | update_spring_boot |
+| pending | 2591-2593 | James | update_spring_boot |
 | pending | 2582-2590 | Juan | 6545-add-rehoming-operation |
 | pending | 2575-2581 | Ibrahim | introduce-apache-httpclient5 |
 | pending | 2574 | Ken | 6837-mdm-rules-mode |
