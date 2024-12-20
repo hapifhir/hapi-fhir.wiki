@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2594-2595| Emre | 6486-implement-patient-merge |
 | pending | 2591-2593 | James | update_spring_boot |
 | pending | 2582-2590 | Juan | 6545-add-rehoming-operation |
 | pending | 2575-2581 | Ibrahim | introduce-apache-httpclient5 |
