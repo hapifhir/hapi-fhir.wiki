@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2596 | Leif | 6574-store-raw-json-when-parsing |
 | pending | 2594-2595| Emre | 6486-implement-patient-merge |
 | pending | 2591-2593 | James | update_spring_boot |
 | pending | 2582-2590 | Juan | 6545-add-rehoming-operation |
