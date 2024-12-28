@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pwnding | 2598-2600 | James | ja_20240718_pk_schema_selector |
+| pwnding | 2598-2601 | James | ja_20240718_pk_schema_selector |
 | pending | 2597 | Ken | 6486-implement-patient-merge |
 | pending | 2596 | Leif | 6574-store-raw-json-when-parsing |
 | pending | 2594-2595| Emre | 6486-implement-patient-merge |
