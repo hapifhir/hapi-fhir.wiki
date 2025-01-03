@@ -5,7 +5,7 @@
 |--------|---------|----------|-------------|
 | pwnding | 2605-2614 | Juan | 6591-share-camel-infrastructure-so-routes-can-be-created-within-modules |
 | pwnding | 2598-2604 | James | ja_20240718_pk_schema_selector |
-| pending | 2597 | Ken | 6486-implement-patient-merge |
+| merged | 2597 | Ken | 6486-implement-patient-merge |
 | pending | 2596 | Leif | 6574-store-raw-json-when-parsing |
 | merged | 2594-2595| Emre | 6486-implement-patient-merge |
 | pending | 2591-2593 | James | update_spring_boot |
