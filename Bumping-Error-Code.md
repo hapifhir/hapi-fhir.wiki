@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2616 | James | ja_20250108_catch_wrong_resource_type |
 | pending | 2605-2615 | Ken | khs-20241228-migration-columns |
 | pending | 2605-2614 | Juan | 6591-share-camel-infrastructure-so-routes-can-be-created-within-modules |
 | pending | 2598-2604 | James | ja_20240718_pk_schema_selector |
