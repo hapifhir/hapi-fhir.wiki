@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending| 2617 | Emre | emre-fhir-patch-replace-fix-3 |
+| merged| 2617 | Emre | emre-fhir-patch-replace-fix-3 |
 | pending | 2616 | James | ja_20250108_catch_wrong_resource_type |
 | pending | 2605-2615 | Ken | khs-20241228-migration-columns |
 | pending | 2605-2614 | Juan | 6591-share-camel-infrastructure-so-routes-can-be-created-within-modules |
