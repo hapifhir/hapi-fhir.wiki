@@ -9,3 +9,5 @@ Since that time, a number of new message broker paradigms have emerged that have
 
 In release 8.2.0, HAPI-FHIR decouples the message broker services from Spring Messaging. SpringMessaging adapters are provided for backwards compatibility.
 
+The new API largely mirrors with Spring Messaging API, with a few important differences.  Here is a mapping from the old API to the new API.
+
