@@ -8,6 +8,7 @@ Welcome to the hapi-fhir wiki!
 * [Writing Documentation](Writing-Documentation)
 * [Batch2 Jobs](Batch2-Jobs)
 * [Adding New ERROR Message Codes](Bumping-Error-Code)
+* [Broker Api Redesign](Broker-Api-Redesign)
 
 Temporary pages:
 
