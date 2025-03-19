@@ -19,4 +19,4 @@ The new API largely mirrors with Spring Messaging API, with a few important diff
 | org.springframework.messaging.MessageHandler<br>a.uhn.fhir.broker.api.IMessageListener&lt;T&gt; | |
 | ca.uhn.fhir.jpa.subscription.channel.api.IChannelReceiver<br>a.uhn.fhir.broker.api.IChannelConsumer&lt;T&gt; | Every IChannelConsumer&lt;T&gt;now has exactly one IMessageListener&lt;T&gt; associated to it |
 
-One significant change with the new API is that consumers and listeners now store the type of messages they expect to receive. Consumers are expected to validate the received message type before calling their listener.  Generic typing on the new classes and methods will help with this enforcement.
+One significant change with the new API is that consumers and listeners now store the type of messages they expect to receive. Consumers are expected to validate the received message type before calling their attached listener.  Generic typing on the new classes and methods helpa with this enforcement.
