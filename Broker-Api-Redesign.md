@@ -3,7 +3,7 @@ HAPI-FHIR requires a message broker to provide asynchronous messaging services f
 - mdm processing
 - batch processing
 
-Prior to HAPI version 8.2.0, HAPI-FHIR's broker api was built on top of [Spring Messaging](https://mvnrepository.com/artifact/org.springframework/spring-messaging), a Spring API for [JMS](https://en.wikipedia.org/wiki/Jakarta_Messaging), an older Java API for asynchronous message processing. HAPI ships with the simple Spring in-memory implementation of this API.
+Prior to HAPI version 8.2.0, HAPI-FHIR's broker api was built on top of [Spring Messaging](https://mvnrepository.com/artifact/org.springframework/spring-messaging), a Spring API for [JMS](https://en.wikipedia.org/wiki/Jakarta_Messaging), the original Java API for asynchronous message processing. HAPI ships with the simple Spring in-memory implementation of this API.
 
 Since that time, a number of new message broker paradigms have emerged that have moved the industry away from JMS.
 
