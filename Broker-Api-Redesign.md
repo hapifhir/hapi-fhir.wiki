@@ -14,9 +14,9 @@ The new API largely mirrors with Spring Messaging API, with a few important diff
 | Old<br>New  | Notes |
 |-----------|----------|
 | ca.uhn.fhir.jpa.subscription.channel.api.IChannelFactory<br>ca.uhn.fhir.broker.api.IBrokerClient  | Creates producers and consumers  |
-| org.springframework.messaging.Message<br>ca.uhn.fhir.rest.server.messaging.IMessage<T> | ResourceModifiedJsonMessage used to inherit from Message now it inherits from IMessage<T> |
-| ca.uhn.fhir.jpa.subscription.channel.api.IChannelProducer<br>ca.uhn.fhir.broker.api.IChannelProducer<T> | The new send method has a ISendResult return value |
-| org.springframework.messaging.MessageHandler<br>a.uhn.fhir.broker.api.IMessageListener<T> | In the new API Consumers and Listeners are always one-to-one |
-| ca.uhn.fhir.jpa.subscription.channel.api.IChannelReceiver<br>a.uhn.fhir.broker.api.IChannelConsumer<T> | IChannelConsumer are now always created with exactly one message listener |
+| org.springframework.messaging.Message<br>ca.uhn.fhir.rest.server.messaging.IMessage&lt;T&gt; | ResourceModifiedJsonMessage used to implement Message now it implements IMessage&lt;<ResourceModifiedMessage>&gt; |
+| ca.uhn.fhir.jpa.subscription.channel.api.IChannelProducer<br>ca.uhn.fhir.broker.api.IChannelProducer&lt;T&gt; | The new send method has a ISendResult return value |
+| org.springframework.messaging.MessageHandler<br>a.uhn.fhir.broker.api.IMessageListener&lt;T&gt; | In the new API Consumers and Listeners are always one-to-one |
+| ca.uhn.fhir.jpa.subscription.channel.api.IChannelReceiver<br>a.uhn.fhir.broker.api.IChannelConsumer&lt;T&gt; | IChannelConsumer are now always created with exactly one message listener |
 
 
