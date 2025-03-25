@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2635  | Emre    | emre-cds-hooks-operation-outcome |
 | pending | 2633-2634  | James    | ja_20250117_tokenization |
 | pending | 2632 | Emre | emre-cds-hooks-enforce-fhir-server-tls |
 | pending | 2631 | Volodymyr | 6621-normalize-sp-name-res_type-columns-from-hfj-spidx-tables |
