@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2642-43 | Emre | emre-partition-req-header |
 | pending | 2637-2641 | Brenin | br-20250415-add-hapi-fhir-repository |
 | pending | 2636  | Michael    | mb-synthea-patient-id-mode |
 | pending | 2635  | Emre    | emre-cds-hooks-operation-outcome |
