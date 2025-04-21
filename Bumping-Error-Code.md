@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2645 | Emre | emre-partition-req-header |
 | pending | 2644 | Luke | ld-20250421-npm-find-package-asset-throw-resource-not-found |
 | pending | 2642-2643 | Emre | emre-partition-req-header |
 | pending | 2637-2641 | Brenin | br-20250415-add-hapi-fhir-repository |
