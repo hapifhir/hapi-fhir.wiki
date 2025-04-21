@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2644 | Luke | ld-20250421-npm-find-package-asset-throw-resource-not-found |
 | pending | 2642-2643 | Emre | emre-partition-req-header |
 | pending | 2637-2641 | Brenin | br-20250415-add-hapi-fhir-repository |
 | pending | 2636  | Michael    | mb-synthea-patient-id-mode |
@@ -38,7 +39,7 @@
 | merged | 2536-2538 | ad1306 | 6023-cds-hooks-allow-arbitrary-strings-for-extensions |
 | pending | 2535 | tadgh | https://github.com/hapifhir/hapi-fhir/issues/6046 |
 | pending | 2534 | jkiddo | https://github.com/hapifhir/hapi-fhir/pull/5975 |
-| pending | 2529-2533 | Luke | ld-20240530-search-url-with-partition-id-keep-existing-table |
+| merged | 2529-2533 | Luke | ld-20240530-search-url-with-partition-id-keep-existing-table |
 | pending | 2528 | jamesagnew | ja_20240616_detect_duplicate_codes |
 | pending | 2527 | leif | 5986-deserialization-of-iresourcepersistenceid |
 | pending | 2526 | leif | 5968-value-set-expansion-filtered-by-url |
