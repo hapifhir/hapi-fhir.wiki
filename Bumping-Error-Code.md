@@ -6,7 +6,7 @@
 | pending | 2645 | Emre | emre-partition-req-header |
 | pending | 2644 | Luke | ld-20250421-npm-find-package-asset-throw-resource-not-found |
 | pending | 2642-2643 | Emre | emre-partition-req-header |
-| pending | 2637-2641 | Brenin | br-20250415-add-hapi-fhir-repository |
+| merged | 2637-2641 | Brenin | br-20250415-add-hapi-fhir-repository |
 | pending | 2636  | Michael    | mb-synthea-patient-id-mode |
 | pending | 2635  | Emre    | emre-cds-hooks-operation-outcome |
 | pending | 2633-2634  | James    | ja_20250117_tokenization |
