@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2646 | Ibrahim | in-memory-valueset-filter-support |
 | pending | 2645 | Emre | emre-partition-req-header |
 | merged | 2644 | Luke | ld-20250421-npm-find-package-asset-throw-resource-not-found |
 | pending | 2642-2643 | Emre | emre-partition-req-header |
@@ -24,7 +25,7 @@
 | merged | 2594-2595| Emre | 6486-implement-patient-merge |
 | pending | 2591-2593 | James | update_spring_boot |
 | pending | 2582-2590 | Juan | 6545-add-rehoming-operation |
-| pending | 2575-2581 | Ibrahim | introduce-apache-httpclient5 |
+| merged | 2575-2581 | Ibrahim | introduce-apache-httpclient5 |
 | pending | 2574 | Ken | 6837-mdm-rules-mode |
 | pending | 2568-2573 | James | ja_20240718_pk_schema_selector |
 | pending | 2567 | Justin Dar | jd-20241030-fix-fulltext-searches-with-accurate-total-2 |
@@ -32,7 +33,7 @@
 | merged | 2554-2559(inclusive),2561 | Luke | 6560-evaluate-measure-timezone | ld-20240919-evaluate-measure-timezone |
 | pending | 2552,2553 | leif | 6285-value-set-expansion-issues |
 | merged | 2548-2551 | ad1306 | 6513-cds-hooks-returns-400-when-extension-passed-in-the-request |
-| pending | 2547 | Ibrahim | fix-xa-suspend-errors |
+| merged | 2547 | Ibrahim | fix-xa-suspend-errors |
 | pending | 2545-2546 | etienne poirier | 6203-subscriptionvalidatinginterceptor-allows-invalid-url-for-rest-hook-endpoint |
 | pending | 2543-2544 | kevindougan | 6173-log-unhandled-exceptions |
 | merged | 2542 | jp | feature-6140-common-api |
