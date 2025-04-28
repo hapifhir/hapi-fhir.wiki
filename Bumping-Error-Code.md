@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2647 | Ken | broker-api |
 | pending | 2646 | Ibrahim | in-memory-valueset-filter-support |
 | pending | 2645 | Emre | emre-partition-req-header |
 | merged | 2644 | Luke | ld-20250421-npm-find-package-asset-throw-resource-not-found |
