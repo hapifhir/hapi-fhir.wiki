@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2701 | PatrickW | fix/expunge-historical-version-exception-message |
 | pending | 2648 - 2700 | Mark | tba |
 | pending | 2647 | Ken | broker-api |
 | pending | 2646 | Ibrahim | in-memory-valueset-filter-support |
