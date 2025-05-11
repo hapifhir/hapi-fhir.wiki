@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2702-2703 | KenS | khs-20250508-mdm-publisher |
 | pending | 2701 | PatrickW | fix/expunge-historical-version-exception-message |
 | pending | 2648 - 2700 | Mark | tba |
 | pending | 2647 | Ken | broker-api |
