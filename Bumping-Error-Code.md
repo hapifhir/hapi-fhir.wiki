@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2705-2709 | Juan | 6996-add-interceptor-to-support-message-severity-modification |
 | pending | 2704 | Leif | 7001-allow-patching-for-primitives |
 | pending | 2702-2703 | KenS | khs-20250508-mdm-publisher |
 | pending | 2701 | PatrickW | fix/expunge-historical-version-exception-message |
