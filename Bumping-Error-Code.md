@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2719 |  Leif | 7001-allow-patching-for-primitives |
 | pending | 2716,2717,2718 | Justin | jd-20250605-support-patch-history-rewrite |
 | pending | 2710-2715 | Leif | 7001-allow-patching-for-primitives |
 | pending | 2705-2709 | Juan | 6996-add-interceptor-to-support-message-severity-modification |
