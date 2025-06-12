@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2722 | Ken | khs-20250603-header-standardization |
 | pending | 2721 | James | fix-transaction-boundary-inside-reduction-step-process-chunk |
 | pending | 2719-2720 |  Leif | 7001-allow-patching-for-primitives |
 | pending | 2716,2717,2718 | Justin | jd-20250605-support-patch-history-rewrite |
