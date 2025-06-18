@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2724 | Leif | 7040-contained-resources-plusplus |
 | pending | 2723 | Emre | emre-merge-provenance |
 | pending | 2722 | Ken | khs-20250603-header-standardization |
 | pending | 2721 | James | fix-transaction-boundary-inside-reduction-step-process-chunk |
