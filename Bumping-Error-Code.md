@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2725, 2726 | Leif | 7071-handle-invalid-fhirpath |
 | pending | 2724 | Leif | 7040-contained-resources-plusplus |
 | pending | 2723 | Emre | emre-merge-provenance |
 | pending | 2722 | Ken | khs-20250603-header-standardization |
