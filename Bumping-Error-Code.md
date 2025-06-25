@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2728-2731 | Emre | emre-undo-replace-references-rebased |
 | pending | 2727 | James | ja_20250909_6983_selective_fulltext |
 | pending | 2725, 2726 | Leif | 7071-handle-invalid-fhirpath |
 | pending | 2724 | Leif | 7040-contained-resources-plusplus |
