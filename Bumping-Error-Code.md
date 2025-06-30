@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2734-2735 | dotasek | do-20250630-core-bump-6-5-27 |
 | pending | 2733 | Yaling | 7095-with-partitioning-a-create-with-update-overwrite-the-initial-resource |
 | pending | 2728-2732 | Emre | emre-undo-replace-references-rebased |
 | pending | 2727 | James | ja_20250909_6983_selective_fulltext |
