@@ -3,6 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
+| pending | 2741-2744 | Justin D. | 7002-supporting-reindex-of-deleted-resources |
 | pending | 2736-2740 | Michael | mb-in-memory-repository |
 | pending | 2734-2735 | dotasek | do-20250630-core-bump-6-5-27 |
 | pending | 2733 | Yaling | 7095-with-partitioning-a-create-with-update-overwrite-the-initial-resource |
@@ -14,7 +15,7 @@
 | pending | 2722 | Ken | khs-20250603-header-standardization |
 | pending | 2721 | James | fix-transaction-boundary-inside-reduction-step-process-chunk |
 | pending | 2719-2720 |  Leif | 7001-allow-patching-for-primitives |
-| pending | 2716,2717,2718 | Justin | jd-20250605-support-patch-history-rewrite |
+| pending | 2716,2717,2718 | Justin D. | jd-20250605-support-patch-history-rewrite |
 | pending | 2710-2715 | Leif | 7001-allow-patching-for-primitives |
 | pending | 2705-2709 | Juan | 6996-add-interceptor-to-support-message-severity-modification |
 | pending | 2704 | Leif | 7001-allow-patching-for-primitives |
