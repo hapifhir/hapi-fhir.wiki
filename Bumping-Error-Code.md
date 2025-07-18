@@ -3,7 +3,7 @@
 ## Active changes
 | status | code value | dev name | hapi branch |
 |--------|---------|----------|-------------|
-| pending | 2747-2750 | Emre | emre-undo-merge-rebased | 
+| pending | 2747-2751 | Emre | emre-undo-merge-rebased | 
 | pending | 2745-2746 | James | ja_20250717_7114_auto_placeholder_concurrency | 
 | pending | 2741-2744 | Justin D. | 7002-supporting-reindex-of-deleted-resources |
 | pending | 2736-2740 | Michael | mb-in-memory-repository |
