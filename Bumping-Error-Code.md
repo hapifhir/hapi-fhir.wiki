@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2756 | james | ja_20250718_add_reindex_pointcut |
 | pending | 2755 | leif | 7118-redoing-everything-operation-filtering |
 | pending | 2752-2754 | Michael | mb-add-kalm-filesystem-repository |
 | pending | 2747-2751 | Emre | emre-undo-merge-rebased-2 | 
