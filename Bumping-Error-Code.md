@@ -11,7 +11,7 @@
 | merged | 2752-2754 | Michael | mb-add-kalm-filesystem-repository |
 | pending | 2747-2751 | Emre | emre-undo-merge-rebased-2 | 
 | pending | 2745-2746 | James | ja_20250717_7114_auto_placeholder_concurrency | 
-| pending | 2741-2744 | Justin D. | 7002-supporting-reindex-of-deleted-resources |
+| merged | 2741-2744 | Justin D. | 7002-supporting-reindex-of-deleted-resources |
 | merged  | 2736-2740 | Michael | mb-in-memory-repository |
 | pending | 2734-2735 | dotasek | do-20250630-core-bump-6-5-27 |
 | pending | 2733 | Yaling | 7095-with-partitioning-a-create-with-update-overwrite-the-initial-resource |
