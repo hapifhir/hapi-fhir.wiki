@@ -3,8 +3,8 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
-| merged | 2786    | Justin D.    | mergeback-1-rel-8-4 |
-| pending | 2781 | James | ja_20250717_7114_auto_placeholder_concurrency | 
+| pending | 2787 | James | ja_20250717_7114_auto_placeholder_concurrency |
+| merged | 2786    | Justin D.    | mergeback-1-rel-8-4 | 
 | pending | 2759-2780 | mark | TBD |
 | pending | 2757-2758 | dotasek | do-20250721-core-bump-6-6-0 |
 | pending | 2756 | james | ja_20250718_add_reindex_pointcut |
