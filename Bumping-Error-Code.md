@@ -10,17 +10,17 @@
 | pending | 2757-2758 | dotasek | do-20250721-core-bump-6-6-0 |
 | pending | 2756 | james | ja_20250718_add_reindex_pointcut |
 | merged | 2752-2754 | Michael | mb-add-kalm-filesystem-repository |
-| pending | 2747-2751 | Emre | emre-undo-merge-rebased-2 | 
+| merged | 2747-2751 | Emre | emre-undo-merge-rebased-2 | 
 | pending | 2745-2746 | James | ja_20250717_7114_auto_placeholder_concurrency | 
 | merged | 2741-2744 | Justin D. | 7002-supporting-reindex-of-deleted-resources |
 | merged  | 2736-2740 | Michael | mb-in-memory-repository |
 | pending | 2734-2735 | dotasek | do-20250630-core-bump-6-5-27 |
 | pending | 2733 | Yaling | 7095-with-partitioning-a-create-with-update-overwrite-the-initial-resource |
-| pending | 2728-2732 | Emre | emre-undo-replace-references-rebased |
+| merged | 2728-2732 | Emre | emre-undo-replace-references-rebased |
 | pending | 2727 | James | ja_20250909_6983_selective_fulltext |
 | pending | 2725, 2726 | Leif | 7071-handle-invalid-fhirpath |
 | pending | 2724 | Leif | 7040-contained-resources-plusplus |
-| pending | 2723 | Emre | emre-merge-provenance |
+| merged | 2723 | Emre | emre-merge-provenance |
 | pending | 2722 | Ken | khs-20250603-header-standardization |
 | pending | 2721 | James | fix-transaction-boundary-inside-reduction-step-process-chunk |
 | pending | 2719-2720 |  Leif | 7001-allow-patching-for-primitives |
