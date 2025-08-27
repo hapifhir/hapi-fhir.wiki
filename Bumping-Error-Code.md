@@ -3,13 +3,14 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2796-2797 | dotasek | do-20250721-core-bump-6-6-0 |
 | pending | 2792-2795 | Leif | 7208-update-search-param-registry |
 | pending | 2789-2791 | James | ja_20250717_7114_auto_placeholder_concurrency |
 | pending | 2788 | Emre | emre-fix-unknown-code-validation-errors |
 | pending | 2787 | James | ja_20250717_7114_auto_placeholder_concurrency |
 | merged | 2786    | Justin D.    | mergeback-1-rel-8-4 | 
 | pending | 2759-2780 | mark | TBD |
-| pending | 2757-2758 | dotasek | do-20250721-core-bump-6-6-0 |
+| rejected | 2757-2758 | dotasek | do-20250721-core-bump-6-6-0 |
 | pending | 2756 | james | ja_20250718_add_reindex_pointcut |
 | merged | 2752-2754 | Michael | mb-add-kalm-filesystem-repository |
 | merged | 2747-2751 | Emre | emre-undo-merge-rebased-2 | 
