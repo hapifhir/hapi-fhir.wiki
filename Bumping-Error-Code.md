@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2803, 2804 | leif | 7227-additional-information-on-rts |
 | pending | 2798-2802 | leif | 7208-update-search-param-registry |
 | pending | 2796-2797 | dotasek | do-20250721-core-bump-6-6-0 |
 | pending | 2792-2795 | Leif | 7208-update-search-param-registry |
