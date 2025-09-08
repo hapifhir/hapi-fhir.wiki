@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2809-2812 | Emre | emre-mdm-eid-match-only |
 | pending | 2805-2808 | james | ja_20250902_fix_concept_translation_for_r5 |
 | pending | 2803, 2804 | leif | 7227-additional-information-on-rts |
 | pending | 2798-2802 | leif | 7208-update-search-param-registry |
