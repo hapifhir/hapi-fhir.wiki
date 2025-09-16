@@ -3,7 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
-| pending | 2814-2815 | James | ja_20250904_add_delete_to_reindex_2 |
+| pending | 2814-2816 | James | ja_20250904_add_delete_to_reindex_2 |
 | pending | 2813 | Leif | 7208-validation-support-path |
 | pending | 2809-2812 | Emre | emre-mdm-eid-match-only |
 | pending | 2805-2808 | james | ja_20250902_fix_concept_translation_for_r5 |
