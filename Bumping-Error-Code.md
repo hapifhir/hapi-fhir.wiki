@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2818 | James | ja_20250922_add_remove_term_mappings |
 | pending | 2817 | LuisB | 7210-consider-resource-whitelist-and-active-search-params-during-exports |
 | pending | 2814-2816 | James | ja_20250904_add_delete_to_reindex_2 |
 | pending | 2813 | Leif | 7208-validation-support-path |
