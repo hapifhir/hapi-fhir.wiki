@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2819 | patrick-werner | capture-sql-grammar-exceptions  |
 | pending | 2818 | James | ja_20250922_add_remove_term_mappings |
 | pending | 2817 | LuisB | 7210-consider-resource-whitelist-and-active-search-params-during-exports |
 | pending | 2814-2816 | James | ja_20250904_add_delete_to_reindex_2 |
@@ -166,6 +167,7 @@
 | pending | 2304 | Ian Marshall | 4610-enable-partitioning-in-bulk-export |
 | pending | 2303 | Etienne Poirier | 4504-resource-submitted-pipeline-is-lost-when-pipeline-encounters-an-issue |
 | merged | 2306 | Luke | ld-20230530-mdm-bundle-identifier-matching-rule-mdm-clear-null-source-resource |
+
 
 HAPI-FHIR uses an error tracking strategy where a unique code value is associated with a particular line of code that throws an error. The number increments as new lines of errors are added.
 
