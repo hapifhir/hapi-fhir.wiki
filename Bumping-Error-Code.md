@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2820 | james | ja_20251106_megascale_bulk_terminology_update |
 | pending | 2819 | patrick-werner | capture-sql-grammar-exceptions  |
 | pending | 2818 | James | ja_20250922_add_remove_term_mappings |
 | pending | 2817 | LuisB | 7210-consider-resource-whitelist-and-active-search-params-during-exports |
