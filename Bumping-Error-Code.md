@@ -3,7 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
-| pending | 2822 | Yaling | 7382-MDM-expansion-on-chained-reference-search |
+| pending | 2822 | Yaling | 7384-MDM-expansion-on-chained-reference-search |
 | pending | 2821 | Jason R | jr-20251124-improve-codeable-concept-merge |
 | pending | 2820 | james | ja_20251106_megascale_bulk_terminology_update |
 | pending | 2819 | patrick-werner | capture-sql-grammar-exceptions  |
