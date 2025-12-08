@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2830 | james | ja_20251204_refactor_reindex_to_bulk_modify_framework |
 | pending | 2823-2829 | dotasek | do-20251128-use-core-6-7-7 |
 | pending | 2822 | Yaling | 7384-MDM-expansion-on-chained-reference-search |
 | pending | 2821 | Jason R | jr-20251124-improve-codeable-concept-merge |
