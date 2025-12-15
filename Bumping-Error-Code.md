@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2834 | Emre | emre-generic-merge-2 | 
 | pending | 2833 | MichaelB | https://github.com/hapifhir/hapi-fhir/pull/7165 |
 | pending | 2831-2832 | JorisHeadease | https://github.com/hapifhir/hapi-fhir/pull/7425 |
 | pending | 2830 | james | ja_20251204_refactor_reindex_to_bulk_modify_framework |
