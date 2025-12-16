@@ -3,7 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
-| pending | 2835 | Volodymyr | 7412-batch-reading-externally-stored-resource-during-search |
+| pending | 2835-2836 | Volodymyr | 7412-batch-reading-externally-stored-resource-during-search |
 | pending | 2834 | Emre | emre-generic-merge-2-rebased | 
 | pending | 2833 | MichaelB | https://github.com/hapifhir/hapi-fhir/pull/7165 |
 | pending | 2831-2832 | JorisHeadease | https://github.com/hapifhir/hapi-fhir/pull/7425 |
