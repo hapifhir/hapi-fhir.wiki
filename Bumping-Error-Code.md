@@ -3,7 +3,6 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
-| pending | 2840 | Etienne | 7501-issue-creating-resources-when-using-patientid-partitioning-mode |
 | pending | 2839 | James | ja_20251209_megascale_pid_bulk_export |
 | pending | 2838 | Emre | emre-generic-merge-2-rebased | 
 | pending | 2837 | James | ja_20251209_megascale_pid_bulk_export |
