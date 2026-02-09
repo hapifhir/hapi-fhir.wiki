@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2840 | James | ja_20260209_avoid_hapi_dupes |
 | pending | 2839 | James | ja_20251209_megascale_pid_bulk_export |
 | pending | 2838 | Emre | emre-generic-merge-2-rebased | 
 | pending | 2837 | James | ja_20251209_megascale_pid_bulk_export |
