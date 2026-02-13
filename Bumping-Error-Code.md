@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| merged | 2841 | James | https://github.com/hapifhir/hapi-fhir/pull/7560 |
 | pending | 2840 | James | ja_20260209_avoid_hapi_dupes |
 | pending | 2839 | James | ja_20251209_megascale_pid_bulk_export |
 | pending | 2838 | Emre | emre-generic-merge-2-rebased | 
