@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2842-3 | Juan | https://github.com/hapifhir/hapi-fhir/pull/7554
 | merged | 2841 | James | https://github.com/hapifhir/hapi-fhir/pull/7560 |
 | pending | 2840 | James | ja_20260209_avoid_hapi_dupes |
 | pending | 2839 | James | ja_20251209_megascale_pid_bulk_export |
