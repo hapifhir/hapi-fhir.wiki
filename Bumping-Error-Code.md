@@ -3,7 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
-| pending | 2846-2848 | Juan | 7585-make-mdm-matchingsimilarity-algorithm-architecture-extensible-via-factory-registration |
+| pending | 2846-2855 | Juan | 7585-make-mdm-matchingsimilarity-algorithm-architecture-extensible-via-factory-registration |
 | pending | 2845 | James | ja_20260217_partitioned_merge |
 | pending | 2842-44 | Juan | https://github.com/hapifhir/hapi-fhir/pull/7554
 | merged | 2841 | James | https://github.com/hapifhir/hapi-fhir/pull/7560 |
