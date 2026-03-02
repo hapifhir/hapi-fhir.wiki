@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2861-2863 | dotasek | do-20260302-org-hl7-fhir-core-8-6-2 |
 | merged | 2856-2860 | Aditya | 7562-support-fhirpath-evaluation-in-cdshooksprefetchtemplate |
 | pending | 2846-2855 | Juan | 7585-make-mdm-matchingsimilarity-algorithm-architecture-extensible-via-factory-registration |
 | pending | 2845 | James | ja_20260217_partitioned_merge |
