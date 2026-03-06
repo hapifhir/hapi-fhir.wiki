@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2873-2874 | Juan | 7585-make-mdm-matchingsimilarity-algorithm-architecture-extensible-via-factory-registration |
 | pending | 2872 | leif | 7609-npm-dry-run |
 | pending | 2864-2871 | james | ja_20260120_pid_mode_resource_policies |
 | pending | 2861-2863 | dotasek | do-20260302-org-hl7-fhir-core-8-6-2 |
