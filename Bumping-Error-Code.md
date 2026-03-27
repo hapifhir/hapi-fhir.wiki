@@ -3,7 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
-| pending | 2888 | James | ja_20260325_terminology_property_improvements |
+| pending | 2888-2889 | James | ja_20260325_terminology_property_improvements |
 | pending | 2887 | leif | stalled-job-gatewaiting |
 | pending | 2885-2886 | James | ja_20260325_terminology_property_improvements |
 | pending | 2883-2884 | James | ja_20260324_streamline_preexisting_unique_index_detection |
