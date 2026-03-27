@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2887 | leif | kafka-with-heartbeat |
 | pending | 2885-2886 | James | ja_20260325_terminology_property_improvements |
 | pending | 2883-2884 | James | ja_20260324_streamline_preexisting_unique_index_detection |
 | pending | 2880-2882 | Emre | emre-merge-patient-id-mode-rebased |
