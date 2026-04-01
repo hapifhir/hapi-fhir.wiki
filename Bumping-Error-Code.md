@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2890-2893 | dotasek | do-20260331-org-hl7-fhir-core-6-9-4 |
 | pending | 2888-2889 | James | ja_20260325_terminology_property_improvements |
 | pending | 2887 | leif | stalled-job-gatewaiting |
 | pending | 2885-2886 | James | ja_20260325_terminology_property_improvements |
