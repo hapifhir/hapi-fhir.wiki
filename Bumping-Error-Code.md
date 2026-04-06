@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2898 | james | ja_20260406_meta_ops_efficiency |
 | pending | 2894-2897 | emre | ed_primary_patient_compartment_extension |
 | pending | 2890-2893 | dotasek | do-20260331-org-hl7-fhir-core-6-9-4 |
 | pending | 2888-2889 | James | ja_20260325_terminology_property_improvements |
