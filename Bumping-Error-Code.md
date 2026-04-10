@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2908-2909 | emre | ed_primary_patient_compartment_extension |
 | pending | 2907 | jason | jr-20260407-recurse-dependencies |
 | pending | 2901-2906 | james | ja_20260401_batch2_job_attachments |
 | pending | 2898-2900 | james | ja_20260406_meta_ops_efficiency |
