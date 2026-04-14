@@ -11,7 +11,7 @@
 | pending | 2894-2897 | emre | ed_primary_patient_compartment_extension |
 | pending | 2890-2893 | dotasek | do-20260331-org-hl7-fhir-core-6-9-4 |
 | pending | 2888-2889 | James | ja_20260325_terminology_property_improvements |
-| pending | 2887 | leif | stalled-job-gatewaiting |
+| pending | 2887 | leif | handling-long-running-tasks |
 | pending | 2885-2886 | James | ja_20260325_terminology_property_improvements |
 | pending | 2883-2884 | James | ja_20260324_streamline_preexisting_unique_index_detection |
 | pending | 2880-2882 | Emre | emre-merge-patient-id-mode-rebased |
