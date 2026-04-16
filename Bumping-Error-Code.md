@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2915-2917 | jason | jr-20260415-error-handling |
 | pending | 2912, 2913, 2914 | leif | handling-long-running-tasks |
 | pending | 2910-2911 | yaling | 7767_validate_resource_expression_for_SP_creation |
 | pending | 2908-2909 | emre | ed_primary_patient_compartment_extension |
