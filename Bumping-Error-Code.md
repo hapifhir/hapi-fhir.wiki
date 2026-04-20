@@ -3,8 +3,8 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
-| merged | 2919-2922 | James ja_20260410_combo_with_dates |
-| pending | 2918 | LuisB | 77777-fix-auto-version-references-cross-partition-bypass |
+| pending | 2919-2922 | James ja_20260410_combo_with_dates |
+| merged | 2918 | LuisB | 77777-fix-auto-version-references-cross-partition-bypass |
 | pending | 2915-2917 | jason | jr-20260415-error-handling |
 | pending | 2912, 2913, 2914 | leif | handling-long-running-tasks |
 | pending | 2910-2911 | yaling | 7767_validate_resource_expression_for_SP_creation |
