@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2924 | Justin D. | jd-20260225-fix-sp-disabling |
 | pending | 2923 | leif | https://github.com/hapifhir/hapi-fhir/pull/7715 |
 | pending | 2919-2922 | James | ja_20260410_combo_with_dates |
 | merged | 2918 | LuisB | 77777-fix-auto-version-references-cross-partition-bypass |
