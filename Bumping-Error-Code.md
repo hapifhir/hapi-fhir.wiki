@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2926-2927 | James | ja_20260428_terminology_write_operations | 
 | pending | 2925 | Justin D. | jd-20260225-fix-sp-disabling |
 | merged | 2924 | James | [ja_20260410_combo_with_dates](https://github.com/hapifhir/hapi-fhir/tree/ja_20260410_combo_with_dates) |
 | pending | 2923 | leif | https://github.com/hapifhir/hapi-fhir/pull/7715 |
