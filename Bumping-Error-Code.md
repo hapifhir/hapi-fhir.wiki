@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2928 | Etienne | GH-7851-fix-subject-chained-sp-megascale | 
 | pending | 2926-2927 | James | ja_20260428_terminology_write_operations | 
 | pending | 2925 | Justin D. | jd-20260225-fix-sp-disabling |
 | merged | 2924 | James | [ja_20260410_combo_with_dates](https://github.com/hapifhir/hapi-fhir/tree/ja_20260410_combo_with_dates) |
