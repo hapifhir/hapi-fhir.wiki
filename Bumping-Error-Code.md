@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2929 | Yaling | 7897-fix-history-query-cache |
 | pending | 2928 | Etienne | GH-7851-fix-subject-chained-sp-megascale | 
 | pending | 2926-2927 | James | ja_20260428_terminology_write_operations | 
 | pending | 2925 | Justin D. | jd-20260225-fix-sp-disabling |
@@ -12,7 +13,7 @@
 | merged | 2918 | LuisB | 77777-fix-auto-version-references-cross-partition-bypass |
 | pending | 2915-2917 | jason | jr-20260415-error-handling |
 | pending | 2912, 2913, 2914 | leif | handling-long-running-tasks |
-| pending | 2910-2911 | yaling | 7767_validate_resource_expression_for_SP_creation |
+| pending | 2910-2911 | Yaling | 7767_validate_resource_expression_for_SP_creation |
 | pending | 2908-2909 | emre | ed_primary_patient_compartment_extension |
 | pending | 2907 | jason | jr-20260407-recurse-dependencies |
 | pending | 2901-2906 | james | ja_20260401_batch2_job_attachments |
