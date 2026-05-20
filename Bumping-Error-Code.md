@@ -3,10 +3,11 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2930 | Justin D. | GL-8717-r5-patch-encounter-npe |
 | pending | 2929 | Yaling | 7897-fix-history-query-cache |
 | pending | 2928 | Etienne | GH-7851-fix-subject-chained-sp-megascale | 
 | pending | 2926-2927 | James | ja_20260428_terminology_write_operations | 
-| pending | 2925 | Justin D. | jd-20260225-fix-sp-disabling |
+| merged | 2925 | Justin D. | jd-20260225-fix-sp-disabling |
 | merged | 2924 | James | [ja_20260410_combo_with_dates](https://github.com/hapifhir/hapi-fhir/tree/ja_20260410_combo_with_dates) |
 | pending | 2923 | leif | https://github.com/hapifhir/hapi-fhir/pull/7715 |
 | pending | 2919-2922 | James | ja_20260410_combo_with_dates |
@@ -26,7 +27,7 @@
 | pending | 2883-2884 | James | ja_20260324_streamline_preexisting_unique_index_detection |
 | pending | 2880-2882 | Emre | emre-merge-patient-id-mode-rebased |
 | pending | 2876-79 | juan | 7649-add-_compartmentchange-search-parameter-to-find-patients-with-compartment-resource-changes-since-a-given-date |
-| pending | 2875 | Justin D. | jd-20260225-fix-sp-disabling |
+| merged | 2875 | Justin D. | jd-20260225-fix-sp-disabling |
 | pending | 2873-2874 | Juan | 7585-make-mdm-matchingsimilarity-algorithm-architecture-extensible-via-factory-registration |
 | pending | 2872 | leif | 7609-npm-dry-run |
 | pending | 2864-2871 | james | ja_20260120_pid_mode_resource_policies |
