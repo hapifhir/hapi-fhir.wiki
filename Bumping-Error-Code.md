@@ -3,7 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
-| pending | 2934-2952 | James | ja_20260501_loinc_loading |
+| pending | 2934-2953 | James | ja_20260501_loinc_loading |
 | pending | 2931-2933 | James | ja_20260522_batch2_write_to_future_steps |
 | pending | 2930 | Justin D. | GL-8717-r5-patch-encounter-npe |
 | pending | 2929 | Yaling | 7897-fix-history-query-cache |
