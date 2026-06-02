@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2956-2956 | James | ja_20260501_loinc_loading |
 | merged | 2955 | Martha | 7901-package-install-fix-resource-status-validation |
 | pending | 2934-2954 | James | ja_20260501_loinc_loading |
 | pending | 2931-2933 | James | ja_20260522_batch2_write_to_future_steps |
