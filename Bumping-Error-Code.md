@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2959-2959 | James | ja_20260501_loinc_loading |
 | pending | 2957-2958 | Patrick W | 8027-fail-on-existing-schema-without-migration-history |
 | pending | 2956-2956 | James | ja_20260501_loinc_loading |
 | merged | 2955 | Martha | 7901-package-install-fix-resource-status-validation |
