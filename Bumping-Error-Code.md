@@ -3,7 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
-| pending | 2962-2969 | James | ja_20260529_import_icd |
+| pending | 2962-2971 | James | ja_20260529_import_icd |
 | pending | 2961 | Patrick W | 8027-fail-on-existing-schema-without-migration-history |
 | pending | 2959-2960 | James | ja_20260501_loinc_loading |
 | pending | 2957-2958 | Patrick W | 8027-fail-on-existing-schema-without-migration-history |
