@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2973| Volodymyr | vk-compressed-token-indexing |
 | pending | 2962-2972 | James | ja_20260529_import_icd |
 | pending | 2961 | Patrick W | 8027-fail-on-existing-schema-without-migration-history |
 | pending | 2959-2960 | James | ja_20260501_loinc_loading |
@@ -49,7 +50,7 @@
 | pending | 2839 | James | ja_20251209_megascale_pid_bulk_export |
 | pending | 2838 | Emre | emre-generic-merge-2-rebased | 
 | pending | 2837 | James | ja_20251209_megascale_pid_bulk_export |
-| pending | 2835-2836 | Volodymyr | 7412-batch-reading-externally-stored-resource-during-search |
+| merged | 2835-2836 | Volodymyr | 7412-batch-reading-externally-stored-resource-during-search |
 | pending | 2834 | Emre | emre-generic-merge-2-rebased | 
 | pending | 2833 | MichaelB | https://github.com/hapifhir/hapi-fhir/pull/7165 |
 | pending | 2831-2832 | JorisHeadease | https://github.com/hapifhir/hapi-fhir/pull/7425 |
@@ -108,7 +109,7 @@
 | pending | 2635  | Emre    | emre-cds-hooks-operation-outcome |
 | pending | 2633-2634  | James    | ja_20250117_tokenization |
 | pending | 2632 | Emre | emre-cds-hooks-enforce-fhir-server-tls |
-| pending | 2631 | Volodymyr | 7412-batch-reading-externally-stored-resource-during-search |
+| merged | 2631 | Volodymyr | 7412-batch-reading-externally-stored-resource-during-search |
 | pending | 2620-2630 | Juan | 6591-share-camel-infrastructure-so-routes-can-be-created-within-modules |
 | merged| 2618-2619 | James | krauzer:6302-upgrade-jena |
 | merged| 2617 | Emre | emre-fhir-patch-replace-fix-3 |
