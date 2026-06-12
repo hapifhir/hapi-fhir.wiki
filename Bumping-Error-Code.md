@@ -3,7 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
-| pending | 2976-2977 | James | ja_20260529_import_icd |
+| pending | 2976-2978 | James | ja_20260529_import_icd |
 | pending | 2974-2975| emre | emre-merge-megascale-patient-id |
 | pending | 2973| Volodymyr | vk-compressed-token-indexing |
 | pending | 2962-2972 | James | ja_20260529_import_icd |
