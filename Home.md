@@ -6,6 +6,7 @@ Welcome to the hapi-fhir wiki!
 * [Contributing](Contributing)
 * [Website Style Guide](Website-Style-Guide)
 * [Writing Documentation](Writing-Documentation)
+* [AI Policy](https://github.com/hapifhir/hapi-fhir/blob/master/AI_POLICY.md)
 * [Batch2 Jobs](Batch2-Jobs)
 * [Adding New ERROR Message Codes](Bumping-Error-Code)
 * [Broker Api Redesign](Broker-Api-Redesign)
