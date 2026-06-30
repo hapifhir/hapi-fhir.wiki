@@ -1,5 +1,6 @@
 Welcome to the hapi-fhir wiki!
 
+* [AI Policy](https://github.com/hapifhir/hapi-fhir/blob/master/AI_POLICY.md)
 * [Getting Help](Getting-Help)
 * [HAPI-FHIR Versioning](Versioning)
 * [Release Process](Release-Process)
