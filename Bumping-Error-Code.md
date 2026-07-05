@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 2993 | james | ja_20260614_valuseset_expansion_batch2 |
 | pending | 2992 | emre | emre_gl8932 |
 | pending | 2986-2991 | james | ja_20260614_valuseset_expansion_batch2 |
 | pending | 2985 | emre | emre_gl8932 |
