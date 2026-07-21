@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 3003 | patrick-werner | parent-child-expansion-filtering |
 | pending | 2997-3002 | granadacoder | feature/jackson-tools-three-infusion-1 |
 | pending | 2996 | Tyner | ehp_20260324_p2p_ingestion_in_patientid_mode2 |
 | pending | 2995 | Tyner | ehp_20260324_p2p_ingestion_in_patientid_mode2 |
