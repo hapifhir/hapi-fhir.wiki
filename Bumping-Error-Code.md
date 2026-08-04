@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 3021 | James | ja_20260722_rework_search |
 | pending | 3017-3020 | tadgh | GL-9002-batch-channel-producer-send |
 | pending | 3016 | james | ja_20260707_rework_searchbuilder |
 | pending | 3009-3015 | emre | emre_megascale-merge-undo-patient-id-mode |
