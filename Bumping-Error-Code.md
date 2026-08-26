@@ -8,7 +8,7 @@
 | pending | 3028, 3029 | Leif | 8228-whitelistpackageloader |
 | merged | 3027 | Leif | 8226-with-delete-cascade |
 | dropped | 3026 | Jason R | jr-20260806-manage-subscription-permission |
-| pending | 3024-3025 | Tyner | ehp_20260324_p2p_ingestion_in_patientid_mode2 |
+| merged | 3024-3025 | Tyner | ehp_20260324_p2p_ingestion_in_patientid_mode2 |
 | pending | 3023 | emre | emre_megascale-merge-resource-limit-count_fix |
 | pending | 3021-3022 | James | ja_20260722_rework_search |
 | pending | 3017-3020 | tadgh | GL-9002-batch-channel-producer-send |
