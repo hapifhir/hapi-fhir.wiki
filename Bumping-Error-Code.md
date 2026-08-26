@@ -17,8 +17,8 @@
 | pending | 3007-3008 | patrick-werner | 7881-spring-boot-4 |
 | merged | 3003-3007 | patrick-werner | parent-child-expansion-filtering |
 | pending | 2997-3002 | granadacoder | feature/jackson-tools-three-infusion-1 |
-| pending | 2996 | Tyner | ehp_20260324_p2p_ingestion_in_patientid_mode2 |
-| pending | 2995 | Tyner | ehp_20260324_p2p_ingestion_in_patientid_mode2 |
+| merged | 2996 | Tyner | ehp_20260324_p2p_ingestion_in_patientid_mode2 |
+| merged | 2995 | Tyner | ehp_20260324_p2p_ingestion_in_patientid_mode2 |
 | merged | 2994 | martha | 7954-fix-package-install-non-canonical-additional-resource-folders |
 | pending | 2993 | james | ja_20260614_valuseset_expansion_batch2 |
 | pending | 2992 | emre | emre_gl8932 |
