@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 3043 | granadacoder | feature/jackson-tools-three-infusion-1 |
 | pending | 3031-3042 | Leif | 8228-whitelistpackageloader |
 | merged | 3030 | Aditya | 8232-cds-hook-prefetch-template-resolution-doesnt-resolve-values-from-resolved-prefetch |
 | pending | 3028, 3029 | Leif | 8228-whitelistpackageloader |
