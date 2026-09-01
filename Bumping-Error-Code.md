@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 3044-3046 | Juan | 8317-mdm-support-multiple-eids-for-a-single-resource-type |
 | pending | 3043 | granadacoder | feature/jackson-tools-three-infusion-1 |
 | pending | 3031-3042 | Leif | 8228-whitelistpackageloader |
 | merged | 3030 | Aditya | 8232-cds-hook-prefetch-template-resolution-doesnt-resolve-values-from-resolved-prefetch |
