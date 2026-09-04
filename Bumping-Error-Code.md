@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 3047 | Martha | 8321-race-condition-terminology |
 | pending | 3044-3046 | Juan | 8317-mdm---support-multiple-eids-for-a-single-resource-type |
 | pending | 3043 | granadacoder | feature/jackson-tools-three-infusion-1 |
 | pending | 3031-3042 | Leif | 8228-whitelistpackageloader |
