@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 3054-3060 | Juan | 7881-spring-boot-4
 | pending | ~~3048, 3049,~~ 3050, 3051, 3052, 3053 | leif | 8383-bulk-export-output-formats |
 | pending | 3047 | Martha | 8321-race-condition-terminology |
 | pending | 3044-3046 | Juan | 8317-mdm---support-multiple-eids-for-a-single-resource-type |
