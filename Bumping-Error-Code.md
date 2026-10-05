@@ -6,7 +6,7 @@
 | pending | 3061 | Martha | 8402-remote-terminology-operations-keep-version
 | pending | 3054-3060 | Juan | 7881-spring-boot-4
 | pending | ~~3048, 3049,~~ 3050, 3051, 3052, 3053 | leif | 8383-bulk-export-output-formats |
-| pending | 3047 | Martha | 8321-race-condition-terminology |
+| merged | 3047 | Martha | 8321-race-condition-terminology |
 | pending | 3044-3046 | Juan | 8317-mdm---support-multiple-eids-for-a-single-resource-type |
 | pending | 3043 | granadacoder | feature/jackson-tools-three-infusion-1 |
 | pending | 3031-3042 | Leif | 8228-whitelistpackageloader |
@@ -177,7 +177,7 @@
 | merged | 2522 | Volodymyr | 5937-reduce-storage-required-for-indexing-tables |
 | pending | 2521 | Leif | batch2-workchunk-states-hapi |
 | pending | 2513-2520 | Etienne | postgres-migrate-from-lob-datatype |
-| pending | 2510-2512 | Martha | mm-20240408-introduce-container-ord-seach-parameter-and-populate |
+| cancelled| 2510-2512 | Martha | mm-20240408-introduce-container-ord-seach-parameter-and-populate |
 | pending | 2508-2509 | dotasek | do-20240311-core-bump-6-3-2 |
 | pending | 2507 | Leif | 5745-ready-state-batch2 |
 | pending | 2505-2506 | Juan | 5410-create-smile-processor-to-read-write-a-message-from-to-a-smile-managed-topic |
