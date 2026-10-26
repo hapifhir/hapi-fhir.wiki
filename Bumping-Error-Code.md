@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 3066 | Martha | 8415-accept-listed-codes-policy |
 | pending | 3064-3065 | James | ja_20261006_combo_tags |
 | pending | 3062, 3063 | Jason R | jr-20261006-multi-thread-mdm |
 | pending | 3061 | Martha | 8402-remote-terminology-operations-keep-version
