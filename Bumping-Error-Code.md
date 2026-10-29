@@ -4,10 +4,11 @@
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
 | pending | 3067 | James | ja_20261025_limit_request_size |
-| pending | 3066 | Martha | 8415-accept-listed-codes-policy |
+| merged | 3067-3068 | Ken | GL-9454-validate-returns-http-500-relaying-the-r |
+| merged | 3066 | Martha | 8415-accept-listed-codes-policy |
 | pending | 3064-3065 | James | ja_20261006_combo_tags |
 | pending | 3062, 3063 | Jason R | jr-20261006-multi-thread-mdm |
-| pending | 3061 | Martha | 8402-remote-terminology-operations-keep-version
+| merged | 3061 | Martha | 8402-remote-terminology-operations-keep-version
 | pending | 3054-3060 | Juan | 7881-spring-boot-4
 | pending | ~~3048, 3049,~~ 3050, 3051, 3052, 3053 | leif | 8383-bulk-export-output-formats |
 | merged | 3047 | Martha | 8321-race-condition-terminology |
