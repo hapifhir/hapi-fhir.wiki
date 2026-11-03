@@ -1,8 +1,9 @@
 # Bumping Error Code Value in HAPI FHIR
-
+GL-9510-batch2-redelivery-lock
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 3072 | Etienne | GL-9510-batch2-redelivery-lock |
 | pending | 3071 | Ivan | 8803-reject-cds-hooks-request-with-mismatched-hook |
 | pending | 3070 | Martha | 8415-not-in-filter-undecided-membership |
 | pending | 3069 | James | ja_20261025_limit_request_size |
