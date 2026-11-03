@@ -3,6 +3,7 @@
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 3071 | Ivan | 8803-reject-cds-hooks-request-with-mismatched-hook |
 | pending | 3070 | Martha | 8415-not-in-filter-undecided-membership |
 | pending | 3069 | James | ja_20261025_limit_request_size |
 | merged | 3067-3068 | Ken | GL-9454-validate-returns-http-500-relaying-the-r |
