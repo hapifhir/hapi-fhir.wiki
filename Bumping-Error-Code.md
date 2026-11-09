@@ -4,14 +4,14 @@ GL-9510-batch2-redelivery-lock
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
 | pending | 3071 | Ivan | 8803-reject-cds-hooks-request-with-mismatched-hook |
-| pending | 3070 | Martha | 8415-not-in-filter-undecided-membership |
-| pending | 3069 | James | ja_20261025_limit_request_size |
+| merged | 3070 | Martha | 8415-not-in-filter-undecided-membership |
+| merged | 3069 | James | ja_20261025_limit_request_size |
 | merged | 3067-3068 | Ken | GL-9454-validate-returns-http-500-relaying-the-r |
-| pending | 3066 | Martha | 8415-not-in-filter-undecided-membership |
-| pending | 3064-3065 | James | ja_20261006_combo_tags |
+| merged | 3066 | Martha | 8415-not-in-filter-undecided-membership |
+| merged | 3064-3065 | James | ja_20261006_combo_tags |
 | pending | 3062, 3063 | Jason R | jr-20261006-multi-thread-mdm |
 | merged | 3061 | Martha | 8402-remote-terminology-operations-keep-version
-| pending | 3054-3060 | Juan | 7881-spring-boot-4
+| merged | 3054-3060 | Juan | 7881-spring-boot-4
 | pending | ~~3048, 3049,~~ 3050, 3051, 3052, 3053 | leif | 8383-bulk-export-output-formats |
 | merged | 3047 | Martha | 8321-race-condition-terminology |
 | pending | 3044-3046 | Juan | 8317-mdm---support-multiple-eids-for-a-single-resource-type |
