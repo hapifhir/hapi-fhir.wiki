@@ -3,6 +3,7 @@ GL-9510-batch2-redelivery-lock
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 3077 | leif | (8815-mdm-parallelprocessing) | 
 | pending | 3076 | james | ja_20261117_restore_export_poll_error_checking | 
 | pending | 3075 | juan | 8853-terminology-jobs-in-storing-transaction |
 | pending | 3074 | leif | (8838-unknown-code-system-not-invalid) |
