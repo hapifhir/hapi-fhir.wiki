@@ -3,6 +3,7 @@ GL-9510-batch2-redelivery-lock
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 3078 | juan | 8876-a-failed-or-cancelled-valueset-pre-expansion-job-leaves-the-valueset-at-expansion_in_progress | 
 | pending | 3077 | leif | (8815-mdm-parallelprocessing) | 
 | pending | 3076 | james | ja_20261117_restore_export_poll_error_checking | 
 | pending | 3075 | juan | 8853-terminology-jobs-in-storing-transaction |
