@@ -4,7 +4,7 @@ GL-9510-batch2-redelivery-lock
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
 | pending | 3080-3082 | juan | 8876-a-failed-or-cancelled-valueset-pre-expansion-job-leaves-the-valueset-at-expansion_in_progress | 
-| pending | 3079 | Martha | 9636-expand-pre-expanded-valueset-on-citus |
+| cancelled | 3079 | Martha | 9636-expand-pre-expanded-valueset-on-citus |
 | pending | 3078 | juan | 8876-a-failed-or-cancelled-valueset-pre-expansion-job-leaves-the-valueset-at-expansion_in_progress | 
 | pending | 3077 | leif | (8815-mdm-parallelprocessing) | 
 | pending | 3076 | james | ja_20261117_restore_export_poll_error_checking | 
