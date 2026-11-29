@@ -3,6 +3,7 @@ GL-9510-batch2-redelivery-lock
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 3085-3089 | Patrick W | 8027-baseline-version-keep-ddl-init |
 | pending | 3080-3084 | juan | 8876-a-failed-or-cancelled-valueset-pre-expansion-job-leaves-the-valueset-at-expansion_in_progress | 
 | cancelled | 3079 | Martha | 9636-expand-pre-expanded-valueset-on-citus |
 | pending | 3078 | juan | 8876-a-failed-or-cancelled-valueset-pre-expansion-job-leaves-the-valueset-at-expansion_in_progress | 
