@@ -3,6 +3,7 @@ GL-9510-batch2-redelivery-lock
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 3091 | Volodymyr Korzh | 8956-type-and-system-level-expunge-ignores-the-request-partition |
 | pending | 3090 | leif | 8872-allow-preresolving-chained-sp-for-any-case |
 | pending | 3085-3089 | Patrick W | 8027-baseline-version-keep-ddl-init |
 | pending | 3080-3084 | juan | 8876-a-failed-or-cancelled-valueset-pre-expansion-job-leaves-the-valueset-at-expansion_in_progress | 
