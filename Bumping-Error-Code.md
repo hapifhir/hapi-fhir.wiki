@@ -54,9 +54,9 @@ GL-9510-batch2-redelivery-lock
 | pending | 2974-2975| emre | emre-merge-megascale-patient-id |
 | pending | 2973| Volodymyr | vk-compressed-token-indexing |
 | pending | 2962-2972 | James | ja_20260529_import_icd |
-| pending | 2961 | Patrick W | 8027-fail-on-existing-schema-without-migration-history |
+| pending | 2961 | Patrick W | 8027-baseline-version-keep-ddl-init |
 | pending | 2959-2960 | James | ja_20260501_loinc_loading |
-| pending | 2957-2958 | Patrick W | 8027-fail-on-existing-schema-without-migration-history |
+| pending | 2957-2958 | Patrick W | 8027-baseline-version-keep-ddl-init |
 | pending | 2956-2956 | James | ja_20260501_loinc_loading |
 | merged | 2955 | Martha | 7901-package-install-fix-resource-status-validation |
 | pending | 2934-2954 | James | ja_20260501_loinc_loading |
