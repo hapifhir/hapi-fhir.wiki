@@ -39,7 +39,7 @@ GL-9510-batch2-redelivery-lock
 | pending | 3017-3020 | tadgh | GL-9002-batch-channel-producer-send |
 | pending | 3016 | james | ja_20260707_rework_searchbuilder |
 | merged | 3009-3015 | emre | emre_megascale-merge-undo-patient-id-mode |
-| pending | 3007-3008 | patrick-werner | 7881-spring-boot-4 |
+| merged | 3008 | patrick-werner | 7881-spring-boot-4 |
 | merged | 3003-3007 | patrick-werner | parent-child-expansion-filtering |
 | pending | 2997-3002 | granadacoder | feature/jackson-tools-three-infusion-1 |
 | merged | 2996 | Tyner | ehp_20260324_p2p_ingestion_in_patientid_mode2 |
