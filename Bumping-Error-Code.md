@@ -3,7 +3,7 @@ GL-9510-batch2-redelivery-lock
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
-| pending | 4002-4004 | Volodymyr Korzh | F299-undo-merge-verify-partition-and-authorization |
+| pending | 3103-3105 | Volodymyr Korzh | F299-undo-merge-verify-partition-and-authorization |
 | pending | 3101-3102 | leif | 8989-do-not-do-partial-searches |
 | merged | 3099-3100 | Gary | 8968-sync-mdm-clear |
 | pending | 3093-3098 | tadgh | 8968-sync-mdm-clear |
