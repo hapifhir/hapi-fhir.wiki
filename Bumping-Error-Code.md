@@ -3,10 +3,11 @@ GL-9510-batch2-redelivery-lock
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 4002-4004 | Volodymyr Korzh | F299-undo-merge-verify-partition-and-authorization |
 | pending | 4000, 4001 | leif | 8989-do-not-do-partial-searches |
 | merged | 3099 | ??? | ??? |
 | pending | 3093-3098 | tadgh | 8968-sync-mdm-clear |
-| pending | 3091-3092 | Volodymyr Korzh | 8956-type-and-system-level-expunge-ignores-the-request-partition |
+| merged | 3091-3092 | Volodymyr Korzh | 8956-type-and-system-level-expunge-ignores-the-request-partition |
 | pending | 3090 | leif | 8872-allow-preresolving-chained-sp-for-any-case |
 | pending | 3085-3089 | Patrick W | 8027-baseline-version-keep-ddl-init |
 | pending | 3080-3084 | juan | 8876-a-failed-or-cancelled-valueset-pre-expansion-job-leaves-the-valueset-at-expansion_in_progress | 
