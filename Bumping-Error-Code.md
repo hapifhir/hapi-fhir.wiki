@@ -3,6 +3,7 @@ GL-9510-batch2-redelivery-lock
 ## Active changes
 | status  | code value | dev name | hapi branch |
 |---------|---------|----------|-------------|
+| pending | 3107 | James | ja_20261221_improve_threadpoolutil |
 | pending | 3106 | Justin D | jd-20261215-F303-history-count-cache-partition |
 | pending | 3103-3105 | Volodymyr Korzh | F299-undo-merge-verify-partition-and-authorization |
 | pending | 3101-3102 | leif | 8989-do-not-do-partial-searches |
